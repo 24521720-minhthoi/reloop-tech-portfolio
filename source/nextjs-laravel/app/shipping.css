@@ -1,0 +1,19 @@
+.ghn-quote,.ghn-connection { margin-top:20px; padding:20px; border:1px solid #b7cbd7; background:#f3f8fc; color:#152b3c; border-radius:6px; }
+.ghn-quote p,.ghn-connection p { margin:10px 0; line-height:1.7; }
+.ghn-connection { margin:0 0 24px; }
+.carrier-panel { padding:24px; min-width:0; }
+.carrier-panel h2 { display:flex; gap:10px; align-items:center; font-size:21px; font-weight:700; margin:0 0 16px; }
+.carrier-panel>p { margin:12px 0; line-height:1.7; }
+.carrier-test-label { font-size:13px; font-weight:700; color:#183d59; letter-spacing:.035em; }
+.carrier-facts { display:grid; gap:12px; margin:20px 0; }
+.carrier-facts>div { display:grid; grid-template-columns:minmax(130px,1fr) minmax(0,1.8fr); gap:16px; border-bottom:1px solid #d6e2e9; padding-bottom:10px; }
+.carrier-facts dt { color:#24445b; }.carrier-facts dd { color:#102a3d; font-weight:600; overflow-wrap:anywhere; }
+.carrier-confirm { display:flex!important; gap:10px; align-items:flex-start; font-size:15px; line-height:1.6; margin:16px 0; }
+.carrier-confirm input { width:18px!important; height:18px!important; margin-top:3px; flex-shrink:0; }
+.carrier-events { display:grid; gap:18px; border-left:2px solid #a9c5d6; padding-left:20px; margin:24px 0 0; }
+.carrier-events time { font-size:13px; color:#284b62; }.carrier-events p { line-height:1.6; margin:5px 0; }
+.carrier-cancel { border-top:1px solid #d6e2e9; margin:20px 0; padding-top:8px; }
+.c2b-shipping>p { margin:12px 0; line-height:1.7; }.c2b-shipping-leg{border-top:1px solid #c8d9e4;margin-top:22px;padding-top:22px;min-width:0}.c2b-shipping-leg h3{font-size:18px;font-weight:700;margin-bottom:16px}.c2b-shipping-leg>p,.c2b-address-summary p{margin:12px 0;line-height:1.7}.c2b-address-summary{margin-bottom:18px;overflow-wrap:anywhere}.c2b-address-form,.c2b-parcel-form,.c2b-create-form{margin-top:20px}.c2b-create-form{padding:18px;border:1px solid #b7cbd7;border-radius:5px;background:#f3f8fc}.c2b-shipping-leg button{white-space:normal}.c2b-shipping-leg .carrier-facts>div{grid-template-columns:minmax(100px,1fr) minmax(0,1.8fr)}
+.carrier-panel button { white-space:normal; }.carrier-panel .btn-primary { justify-content:center; }
+.checkout-fields select { border:1px solid var(--line-strong); background:white; color:var(--ink); padding:13px 14px; border-radius:4px; min-height:48px; width:100%; }
+@media(max-width:600px){.carrier-panel,.ghn-quote,.ghn-connection{padding:16px}.carrier-facts>div{grid-template-columns:1fr;gap:4px}.carrier-panel .checkout-action-row{align-items:stretch;flex-direction:column}.carrier-panel button{max-width:100%}}

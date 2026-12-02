@@ -1,0 +1,246 @@
+{
+    "source":  "https://api.vietqr.io/v2/banks",
+    "updated":  "2026-10-29",
+    "banks":  [
+                  {
+                      "bin":  "970430",
+                      "name":  "PGBank",
+                      "full_name":  "Ngân hàng TMCP Thịnh vượng và Phát triển"
+                  },
+                  {
+                      "bin":  "970428",
+                      "name":  "NamABank",
+                      "full_name":  "Ngân hàng TMCP Nam Á"
+                  },
+                  {
+                      "bin":  "970427",
+                      "name":  "VietABank",
+                      "full_name":  "Ngân hàng TMCP Việt Á"
+                  },
+                  {
+                      "bin":  "970440",
+                      "name":  "SeABank",
+                      "full_name":  "Ngân hàng TMCP Đông Nam Á"
+                  },
+                  {
+                      "bin":  "970438",
+                      "name":  "BaoVietBank",
+                      "full_name":  "Ngân hàng TMCP Bảo Việt"
+                  },
+                  {
+                      "bin":  "970433",
+                      "name":  "VietBank",
+                      "full_name":  "Ngân hàng TMCP Việt Nam Thương Tín"
+                  },
+                  {
+                      "bin":  "970414",
+                      "name":  "MBV",
+                      "full_name":  "Ngân hàng TNHH MTV Việt Nam Hiện Đại"
+                  },
+                  {
+                      "bin":  "970412",
+                      "name":  "PVcomBank",
+                      "full_name":  "Ngân hàng TMCP Đại Chúng Việt Nam"
+                  },
+                  {
+                      "bin":  "971025",
+                      "name":  "MoMo",
+                      "full_name":  "CTCP Dịch Vụ Di Động Trực Tuyến"
+                  },
+                  {
+                      "bin":  "970425",
+                      "name":  "ABBANK",
+                      "full_name":  "Ngân hàng TMCP An Bình"
+                  },
+                  {
+                      "bin":  "970424",
+                      "name":  "ShinhanBank",
+                      "full_name":  "Ngân hàng TNHH MTV Shinhan Việt Nam"
+                  },
+                  {
+                      "bin":  "970419",
+                      "name":  "NCB",
+                      "full_name":  "Ngân hàng TMCP Quốc Dân"
+                  },
+                  {
+                      "bin":  "970444",
+                      "name":  "CBBank",
+                      "full_name":  "Ngân hàng Thương mại trách nhiệm hữu hạn một thành viên Ngoại thương Công nghệ số (Vietcombank Neo Limited)"
+                  },
+                  {
+                      "bin":  "422589",
+                      "name":  "CIMB",
+                      "full_name":  "Ngân hàng TNHH MTV CIMB Việt Nam"
+                  },
+                  {
+                      "bin":  "970434",
+                      "name":  "IndovinaBank",
+                      "full_name":  "Ngân hàng TNHH Indovina"
+                  },
+                  {
+                      "bin":  "970463",
+                      "name":  "KookminHCM",
+                      "full_name":  "Ngân hàng Kookmin - Chi nhánh Thành phố Hồ Chí Minh"
+                  },
+                  {
+                      "bin":  "970462",
+                      "name":  "KookminHN",
+                      "full_name":  "Ngân hàng Kookmin - Chi nhánh Hà Nội"
+                  },
+                  {
+                      "bin":  "970457",
+                      "name":  "Woori",
+                      "full_name":  "Ngân hàng TNHH MTV Woori Việt Nam"
+                  },
+                  {
+                      "bin":  "970452",
+                      "name":  "KienLongBank",
+                      "full_name":  "Ngân hàng TMCP Kiên Long"
+                  },
+                  {
+                      "bin":  "970449",
+                      "name":  "LPBank",
+                      "full_name":  "Ngân hàng TMCP Lộc Phát Việt Nam"
+                  },
+                  {
+                      "bin":  "970446",
+                      "name":  "COOPBANK",
+                      "full_name":  "Ngân hàng Hợp tác xã Việt Nam"
+                  },
+                  {
+                      "bin":  "971032",
+                      "name":  "MVAS",
+                      "full_name":  "Trung tâm Dịch vụ số Mobifone – Chi nhánh Tổng Công ty viễn thông Mobifone"
+                  },
+                  {
+                      "bin":  "971101",
+                      "name":  "ZaloPay",
+                      "full_name":  "Ví điện tử ZaloPay"
+                  },
+                  {
+                      "bin":  "668888",
+                      "name":  "KBank",
+                      "full_name":  "Ngân hàng Đại chúng TNHH Kasikornbank"
+                  },
+                  {
+                      "bin":  "970432",
+                      "name":  "VPBank",
+                      "full_name":  "Ngân hàng TMCP Việt Nam Thịnh Vượng"
+                  },
+                  {
+                      "bin":  "970416",
+                      "name":  "ACB",
+                      "full_name":  "Ngân hàng TMCP Á Châu"
+                  },
+                  {
+                      "bin":  "970407",
+                      "name":  "Techcombank",
+                      "full_name":  "Ngân hàng TMCP Kỹ thương Việt Nam"
+                  },
+                  {
+                      "bin":  "970437",
+                      "name":  "HDBank",
+                      "full_name":  "Ngân hàng TMCP Phát triển Thành phố Hồ Chí Minh"
+                  },
+                  {
+                      "bin":  "970403",
+                      "name":  "Sacombank",
+                      "full_name":  "Ngân hàng TMCP Sài Gòn Tài Lộc"
+                  },
+                  {
+                      "bin":  "970423",
+                      "name":  "TPBank",
+                      "full_name":  "Ngân hàng TMCP Tiên Phong"
+                  },
+                  {
+                      "bin":  "970418",
+                      "name":  "BIDV",
+                      "full_name":  "Ngân hàng TMCP Đầu tư và Phát triển Việt Nam"
+                  },
+                  {
+                      "bin":  "970436",
+                      "name":  "Vietcombank",
+                      "full_name":  "Ngân hàng TMCP Ngoại Thương Việt Nam"
+                  },
+                  {
+                      "bin":  "970415",
+                      "name":  "VietinBank",
+                      "full_name":  "Ngân hàng TMCP Công thương Việt Nam"
+                  },
+                  {
+                      "bin":  "970422",
+                      "name":  "MBBank",
+                      "full_name":  "Ngân hàng TMCP Quân đội"
+                  },
+                  {
+                      "bin":  "970448",
+                      "name":  "OCB",
+                      "full_name":  "Ngân hàng TMCP Phương Đông"
+                  },
+                  {
+                      "bin":  "970405",
+                      "name":  "Agribank",
+                      "full_name":  "Ngân hàng Nông nghiệp và Phát triển Nông thôn Việt Nam"
+                  },
+                  {
+                      "bin":  "963388",
+                      "name":  "Timo",
+                      "full_name":  "Ngân hàng số Timo by Ban Viet Bank (Timo by Ban Viet Bank)"
+                  },
+                  {
+                      "bin":  "546035",
+                      "name":  "Ubank",
+                      "full_name":  "TMCP Việt Nam Thịnh Vượng - Ngân hàng số Ubank by VPBank"
+                  },
+                  {
+                      "bin":  "546034",
+                      "name":  "CAKE",
+                      "full_name":  "TMCP Việt Nam Thịnh Vượng - Ngân hàng số CAKE by VPBank"
+                  },
+                  {
+                      "bin":  "971133",
+                      "name":  "PVcomBank Pay",
+                      "full_name":  "Ngân hàng số PVcomBank"
+                  },
+                  {
+                      "bin":  "970409",
+                      "name":  "BacABank",
+                      "full_name":  "Ngân hàng TMCP Bắc Á"
+                  },
+                  {
+                      "bin":  "970400",
+                      "name":  "SaigonBank",
+                      "full_name":  "Ngân hàng TMCP Sài Gòn Công Thương"
+                  },
+                  {
+                      "bin":  "970441",
+                      "name":  "VIB",
+                      "full_name":  "Ngân hàng TMCP Quốc tế Việt Nam"
+                  },
+                  {
+                      "bin":  "970429",
+                      "name":  "SCB",
+                      "full_name":  "Ngân hàng TMCP Sài Gòn"
+                  },
+                  {
+                      "bin":  "970454",
+                      "name":  "VietCapitalBank",
+                      "full_name":  "Ngân hàng TMCP Bản Việt"
+                  },
+                  {
+                      "bin":  "970426",
+                      "name":  "MSB",
+                      "full_name":  "Ngân hàng TMCP Hàng Hải"
+                  },
+                  {
+                      "bin":  "970431",
+                      "name":  "Eximbank",
+                      "full_name":  "Ngân hàng TMCP Xuất Nhập khẩu Việt Nam"
+                  },
+                  {
+                      "bin":  "970443",
+                      "name":  "SHB",
+                      "full_name":  "Ngân hàng TMCP Sài Gòn - Hà Nội"
+                  }
+              ]
+}

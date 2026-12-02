@@ -20,6 +20,16 @@ ReLoop Tech là đồ án nhóm về một cửa hàng thiết bị đã qua s�
 
 Ảnh cửa hàng và trợ lý được chụp trên bản Zeta ngày 18/11/2026. Ảnh vận hành được chụp từ bản chạy thử Next.js và Laravel với SQLite và dữ liệu giả lập. Bộ kiểm thử cục bộ đạt **72 ca, 769 phép xác nhận**. Phần trợ lý xác minh hành vi tra cứu và giao diện phản hồi.
 
+## Mã nguồn và hướng dẫn chạy
+
+| Phiên bản | Nội dung |
+| --- | --- |
+| [Next.js và Laravel](source/nextjs-laravel/) | Bản nguồn có khu vận hành, tích hợp thanh toán, giao nhận và hậu mãi. Kèm giao diện, API, migration, seed, CSV 500 sản phẩm, bộ kiểm thử và tài liệu. Xem [hướng dẫn chạy](source/nextjs-laravel/README.md). |
+| [Nguyên mẫu Vercel và Neon](source/vercel-neon-prototype/) | Bản Next.js với API tích hợp, PostgreSQL và dữ liệu mẫu. Xem [hướng dẫn chạy](source/vercel-neon-prototype/README.md). |
+| [Bản demo Sites](source/sites-demo/) | Biến thể demo với giao diện, API, seed, cấu hình D1 và mã chạy trên Workers. Xem [hướng dẫn](source/sites-demo/README.md). |
+
+Mỗi thư mục là một phiên bản độc lập trong workspace. Cài thư viện từ các tệp khóa đi kèm và dùng hướng dẫn cấu hình của đúng phiên bản. Các tích hợp bên ngoài cần cấu hình môi trường riêng. Mẫu cấu hình có thể dùng để tạo tệp `.env` cục bộ.
+
 ## Ảnh minh chứng
 
 **Hồ sơ công khai của một máy Dell.** Bảng tình trạng ghi riêng thông số theo nguồn và những mục đang chờ cập nhật.

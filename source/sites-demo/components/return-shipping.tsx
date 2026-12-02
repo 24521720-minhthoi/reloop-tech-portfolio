@@ -1,0 +1,45 @@
+"use client";
+
+import { FormEvent, useCallback, useEffect, useRef, useState } from "react";
+import { apiRequest } from "@/lib/api-client";
+import { CarrierConnection, ShippingAddress, ShippingQuote, money } from "@/lib/shop-api";
+import { GhnAddressFields } from "./ghn-address-fields";
+import { ShopNotice } from "./shop-notice";
+
+type Shipment = { id: string; attempt: number; carrier_code?: string; partner_reference: string; status: string; status_label: string; cod_amount: number; quoted_fee: number; last_error?: string; events: { id: number; status_label: string; note: string; applied: boolean; occurred_at: string }[] };
+type Room = { connection: CarrierConnection; address?: ShippingAddress; version: number; editable: boolean; shipments: Shipment[]; fee_policy: string };
+const empty: ShippingAddress = { name: "", phone: "", province: "", ward: "", address: "" };
+
+export function ReturnShipping({ id, admin, changed }: { id: string; admin: boolean; changed: () => unknown }) {
+  const [room, setRoom] = useState<Room>(); const [error, setError] = useState<unknown>(); const [pending, setPending] = useState(false); const busy = useRef(false);
+  const [editing, setEditing] = useState(false); const [address, setAddress] = useState(empty); const [version, setVersion] = useState(0); const [clock, setClock] = useState(Date.now());
+  const [parcel, setParcel] = useState({ weight_g: 700, length_cm: 30, width_cm: 20, height_cm: 10 });
+  const [quoteResult, setQuote] = useState<{ key: string; data: ShippingQuote }>(); const last = useRef(""); const onChange = useRef(changed); onChange.current = changed;
+  const base = `/return-shipping/${id}`;
+  const load = useCallback(async () => { try { const data = await apiRequest<Room>(base); setRoom(data); const state = data.shipments[0]?.status || ""; if (last.current && last.current !== state) onChange.current(); last.current = state; } catch (e) { setError(e); } }, [base]);
+  useEffect(() => { void load(); const poll = setInterval(() => { if (!document.hidden) void load(); }, 15000); const tick = setInterval(() => setClock(Date.now()), 1000); return () => { clearInterval(poll); clearInterval(tick); }; }, [load]);
+  const key = JSON.stringify({ version: room?.version, parcel }); const quote = quoteResult?.key === key && Date.parse(quoteResult.data.expires_at) > clock ? quoteResult.data : undefined;
+  const shipment = room?.shipments[0];
+  async function act(path: string, body: object, method = "POST") {
+    if (busy.current) return; busy.current = true; setPending(true); setError(null);
+    try { await apiRequest(path, { method, body: JSON.stringify(body) }); setEditing(false); await load(); onChange.current(); }
+    catch (e) { setError(e); await load(); } finally { busy.current = false; setPending(false); }
+  }
+  async function preview(e: FormEvent) { e.preventDefault(); if (busy.current) return; busy.current = true; setPending(true); setError(null); try { const data = await apiRequest<ShippingQuote>(`${base}/quote`, { method: "POST", body: JSON.stringify(parcel) }); setQuote({ key, data }); } catch (e) { setError(e); } finally { busy.current = false; setPending(false); } }
+  async function label() { const popup = window.open("about:blank", "_blank"); if (popup) popup.opener = null; setPending(true); try { const data = await apiRequest<{ url: string }>(`/shipping/shipments/${shipment!.id}/label-url`, { method: "POST", body: "{}" }); if (!data.url.startsWith("https://dev-online-gateway.ghn.vn/a5/public-api/printA5?token=")) throw Error("Nhãn chưa đúng GHN staging."); if (popup) popup.location.href = data.url; else throw Error("Cho phép cửa sổ bật lên để in nhãn."); } catch (e) { popup?.close(); setError(e); } finally { setPending(false); } }
+  if (room && room.connection.mode !== "ghn_staging" && !room.shipments.length) return null;
+  return <section className="after-sales-card" aria-label="GHN nhận hàng hoàn"><h2>Gửi trả thiết bị về ReLoop</h2><ShopNotice error={error} returnTo={admin ? `/admin/returns/${id}` : `/returns/${id}`} />
+    {room && <><p className="carrier-test-label">GHN STAGING · KHÔNG LẤY / GIAO HÀNG THẬT</p><p>{room.fee_policy}</p>
+      {room.address && <p><strong>{room.address.name} · {room.address.phone}</strong><br />{room.address.address}, {room.address.ward}, {room.address.province}</p>}
+      {!admin && room.editable && !editing && <button className="btn-secondary" onClick={() => { setAddress(room.address || empty); setVersion(room.version); setEditing(true); }}>{room.address ? "Sửa địa chỉ lấy hàng" : "Đăng ký GHN lấy hàng tại nhà"}</button>}
+      {!admin && editing && room.editable && <form className="after-sales-form" onSubmit={e => { e.preventDefault(); void act(`${base}/address`, { address, expected_version: version, confirmed: true }, "PUT"); }}><label>Người bàn giao<input name="return_contact_name" required minLength={2} maxLength={100} value={address.name} onChange={e => setAddress({ ...address, name: e.target.value })} /></label><label>Số điện thoại<input name="return_contact_phone" type="tel" required pattern="(0[35789][0-9]{8}|\+84[35789][0-9]{8})" value={address.phone} onChange={e => setAddress({ ...address, phone: e.target.value })} /></label><GhnAddressFields value={address} onChange={setAddress} /><label>Số nhà, tên đường<input name="return_street" required minLength={5} maxLength={350} value={address.address} onChange={e => setAddress({ ...address, address: e.target.value })} /></label><label className="after-sales-check"><input type="checkbox" required />Tôi đã kiểm tra địa chỉ, đóng gói máy và phụ kiện. Chờ xác nhận vận đơn trước khi bàn giao.</label><div className="after-sales-actions"><button className="btn-primary" disabled={pending}>Xác nhận địa chỉ lấy hàng</button><button className="btn-secondary" type="button" disabled={pending} onClick={() => setEditing(false)}>Đóng</button></div></form>}
+      {admin && room.editable && room.address && <><form className="after-sales-form" onSubmit={preview}><h3>Cân đo kiện hàng hoàn</h3><div className="after-sales-grid">{[["weight_g", "Khối lượng cả hộp (gram)"], ["length_cm", "Chiều dài (cm)"], ["width_cm", "Chiều rộng (cm)"], ["height_cm", "Chiều cao (cm)"]].map(([name, title]) => <label key={name}>{title}<input type="number" min={name === "weight_g" ? 100 : 1} max={name === "weight_g" ? 19999 : 150} required value={parcel[name as keyof typeof parcel]} onChange={e => setParcel({ ...parcel, [name]: Number(e.target.value) })} /></label>)}</div><button className="btn-secondary" disabled={pending || !room.connection.ready}>Tính cước hàng hoàn GHN</button></form>{quote && <form className="after-sales-form" onSubmit={e => { e.preventDefault(); void act(`${base}/shipment`, { shipping_quote_id: quote.id, expected_fee: quote.fee, confirmed: true }); }}><p>Cước ReLoop chịu: <strong>{money(quote.fee)}</strong>. Báo phí đến {new Date(quote.expires_at).toLocaleTimeString("vi-VN")}.</p><label className="after-sales-check"><input type="checkbox" required />Đã kiểm tra kiện, địa chỉ và chỉ tạo vận đơn staging, COD 0₫.</label><button className="btn-primary" disabled={pending}>Tạo vận đơn hàng hoàn GHN</button></form>}</>}
+      {!shipment && <p>{room.address ? "Đã có địa chỉ. Chờ ReLoop tạo vận đơn và xác nhận lấy hàng." : "Chưa có vận đơn. Khách xác nhận địa chỉ hoặc chọn tự gửi bên dưới."}</p>}
+      {shipment && <><dl className="after-sales-facts"><div><dt>Trạng thái hãng</dt><dd>{shipment.status_label}</dd></div><div><dt>Mã GHN chiều khách → kho</dt><dd>{shipment.carrier_code || "Đang đối chiếu kết quả tạo"}</dd></div><div><dt>COD</dt><dd>{money(shipment.cod_amount)}</dd></div></dl>{shipment.last_error && <p role="alert">{shipment.last_error}</p>}<div className="after-sales-actions">{admin && <button type="button" className="btn-secondary" disabled={pending} onClick={() => act(`/admin/shipments/${shipment.id}/sync`, {})}>Đồng bộ từ GHN</button>}{shipment.carrier_code && <button className="btn-secondary" disabled={pending} onClick={label}>In nhãn hàng hoàn</button>}</div>
+        {admin && ["CREATED", "PICKING_UP", "ACCEPTED", "PICKUP_FAILED", "PICKUP_DELAYED"].includes(shipment.status) && <form className="after-sales-form" onSubmit={e => { e.preventDefault(); void act(`/admin/shipments/${shipment.id}/cancel`, { confirmed: true }); }}><label className="after-sales-check"><input type="checkbox" required />Xác nhận yêu cầu hủy vận đơn trước khi hãng lấy hàng.</label><button className="btn-secondary" disabled={pending}>Hủy vận đơn hàng hoàn</button></form>}
+        <ol className="after-sales-timeline">{shipment.events.filter(e => e.applied).slice(0, 8).map(e => <li key={e.id}><strong>{e.status_label}</strong><p>{e.note}</p><time>{new Date(e.occurred_at).toLocaleString("vi-VN")}</time></li>)}</ol>
+      </>}
+      {room.shipments.length > 1 && <details><summary>Lịch sử vận đơn trước</summary>{room.shipments.slice(1).map(s => <p key={s.id}>{s.carrier_code || s.partner_reference} · {s.status_label}</p>)}</details>}
+    </>}
+  </section>;
+}

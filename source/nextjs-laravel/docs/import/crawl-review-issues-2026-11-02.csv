@@ -1,0 +1,536 @@
+﻿csv_row,severity,code,field,title,source_url,detail
+2,INFO,DESCRIPTION_EMPTY,description_text,iPhone 16 Pro Max 256GB - Cũ Đẹp,https://cellphones.com.vn/iphone-16-pro-max256gb-cu-dep.html,Chưa có mô tả sạch.
+3,INFO,DESCRIPTION_EMPTY,description_text,Laptop Dell 15 DC15250 71084746 - Cũ Đẹp,https://cellphones.com.vn/laptop-dell-15-dc15250-71084746-cu-dep.html,Chưa có mô tả sạch.
+3,REVIEW,LAPTOP_STORAGE_UNPARSED,storage_gb,Laptop Dell 15 DC15250 71084746 - Cũ Đẹp,https://cellphones.com.vn/laptop-dell-15-dc15250-71084746-cu-dep.html,"{""Ổ cứng"": ""512GB SSD M.2 PCIe NVMe Hỗ trợ SSD M.2 2280 tối đa 2TB""}"
+4,INFO,DESCRIPTION_EMPTY,description_text,iPad Air 13 inch M3 Wifi 128GB 2025 - Cũ trầy xước,https://cellphones.com.vn/ipad-air-m3-13-inch-cu-tray-xuoc.html,Chưa có mô tả sạch.
+5,INFO,DESCRIPTION_EMPTY,description_text,Máy ảnh kỹ thuật số Sony ZV-1F - Cũ đẹp,https://cellphones.com.vn/may-anh-ky-thuat-so-sony-zv-1f-cu-dep.html,Chưa có mô tả sạch.
+6,INFO,DESCRIPTION_EMPTY,description_text,iPhone 14 Pro Max 128GB - Cũ Đẹp,https://cellphones.com.vn/iphone-14-pro-max-cu-dep.html,Chưa có mô tả sạch.
+7,INFO,DESCRIPTION_EMPTY,description_text,Laptop Lenovo Yoga Duet 7 13ITL6 82MA009NVN - Cũ Xước Cấn,https://cellphones.com.vn/laptop-lenovo-yoga-duet-7-13itl6-82ma009nvn-cu-xuoc-can.html,Chưa có mô tả sạch.
+8,INFO,DESCRIPTION_EMPTY,description_text,Máy Tính Bảng Huawei Matepad 11.5''S 8GB 256GB - Cũ Đẹp,https://cellphones.com.vn/may-tinh-bang-huawei-matepad-11-5-s-8gb-256gb-cu-dep.html,Chưa có mô tả sạch.
+9,INFO,DESCRIPTION_EMPTY,description_text,Máy ảnh kỹ thuật số Sony ZV-1 II - Cũ đẹp,https://cellphones.com.vn/may-anh-ky-thuat-so-sony-zv-1-ii-cu-dep.html,Chưa có mô tả sạch.
+10,INFO,DESCRIPTION_EMPTY,description_text,iPhone 15 Pro Max 256GB - Cũ Đẹp,https://cellphones.com.vn/iphone-15-pro-max-256gb-cu-dep.html,Chưa có mô tả sạch.
+11,INFO,DESCRIPTION_EMPTY,description_text,Laptop Dell 15 DC15255 X9YM41 - Cũ Trầy Xước,https://cellphones.com.vn/laptop-dell-15-dc15255-x9ym41-cu-tray-xuoc.html,Chưa có mô tả sạch.
+12,INFO,DESCRIPTION_EMPTY,description_text,iPad Pro chip M5 11 inch Wifi 256GB - Cũ đẹp,https://cellphones.com.vn/ipad-pro-m5-11-inch-256gb-cu-dep.html,Chưa có mô tả sạch.
+13,INFO,DESCRIPTION_EMPTY,description_text,iPhone 17 Pro Max 256GB - Cũ Đẹp,https://cellphones.com.vn/iphone-17-pro-max-cu-dep.html,Chưa có mô tả sạch.
+14,INFO,DESCRIPTION_EMPTY,description_text,Laptop HP Pavilion 15-EG2056TU 6K786PA - Cũ Xước Cấn,https://cellphones.com.vn/laptop-hp-pavilion-15-eg2056tu-6k786pa-cu-xuoc-can.html,Chưa có mô tả sạch.
+15,INFO,DESCRIPTION_EMPTY,description_text,iPad Air 11 inch M3 Wifi 256GB 2025 - Cũ Đẹp,https://cellphones.com.vn/ipad-air-m3-11-inch-256gb-cu-dep.html,Chưa có mô tả sạch.
+16,INFO,DESCRIPTION_EMPTY,description_text,iPhone 15 Plus 128GB - Cũ Đẹp,https://cellphones.com.vn/iphone-15-plus-cu-dep.html,Chưa có mô tả sạch.
+17,INFO,DESCRIPTION_EMPTY,description_text,Laptop Huawei Matebook D15 - Cũ Đẹp,https://cellphones.com.vn/laptop-huawei-matebook-d15-r7-5700u-cu-dep.html,Chưa có mô tả sạch.
+18,INFO,DESCRIPTION_EMPTY,description_text,iPhone 14 Plus 128GB - Cũ Đẹp,https://cellphones.com.vn/iphone-14-plus-cu-dep.html,Chưa có mô tả sạch.
+19,INFO,DESCRIPTION_EMPTY,description_text,Laptop Asus Zenbook 14 ROG Zephyrus G14 GA403UU-QS101W - Cũ Đẹp,https://cellphones.com.vn/laptop-asus-gaming-rog-zephyrus-g14-ga403uu-qs101w-cu-dep.html,Chưa có mô tả sạch.
+19,REVIEW,LAPTOP_STORAGE_UNPARSED,storage_gb,Laptop Asus Zenbook 14 ROG Zephyrus G14 GA403UU-QS101W - Cũ Đẹp,https://cellphones.com.vn/laptop-asus-gaming-rog-zephyrus-g14-ga403uu-qs101w-cu-dep.html,"{""Ổ cứng"": ""512GB M.2 2280 PCIe Gen4 SSD1TB M.2 2280 PCIe Gen4 SSD""}"
+20,INFO,DESCRIPTION_EMPTY,description_text,Samsung Galaxy S26 Ultra 5G 12GB 256GB - Cũ đẹp,https://cellphones.com.vn/dien-thoai-samsung-galaxy-s26-ultra-5g-12gb-256gb-cu-dep.html,Chưa có mô tả sạch.
+21,INFO,DESCRIPTION_EMPTY,description_text,OPPO Reno15 5G 12GB 256GB - Cũ đẹp,https://cellphones.com.vn/dien-thoai-oppo-reno15-cu-dep.html,Chưa có mô tả sạch.
+22,INFO,DESCRIPTION_EMPTY,description_text,Samsung Galaxy S25 Ultra 5G 12GB 512GB - Cũ Đẹp,https://cellphones.com.vn/dien-thoai-samsung-galaxy-s25-ultra-5g-512gb-cu-dep.html,Chưa có mô tả sạch.
+23,INFO,DESCRIPTION_EMPTY,description_text,Laptop ASUS TUF Gaming A15 FA506NCG-HN184W - Cũ Trầy Xước,https://cellphones.com.vn/laptop-asus-tuf-gaming-a15-fa506ncg-hn184w-cu-tray-xuoc.html,Chưa có mô tả sạch.
+23,REVIEW,LAPTOP_STORAGE_UNPARSED,storage_gb,Laptop ASUS TUF Gaming A15 FA506NCG-HN184W - Cũ Trầy Xước,https://cellphones.com.vn/laptop-asus-tuf-gaming-a15-fa506ncg-hn184w-cu-tray-xuoc.html,"{""Ổ cứng"": ""512GB PCIe 4.0 NVMe M.2 SSD )2 Khe cắm M.2 hỗ trợ cả SATA hoặc NVMe, tối đa 1TB)""}"
+24,INFO,DESCRIPTION_EMPTY,description_text,iPad A16 Wifi 128GB 2025 - Cũ Đẹp,https://cellphones.com.vn/ipad-a16-11-inch-cu-dep.html,Chưa có mô tả sạch.
+25,INFO,DESCRIPTION_EMPTY,description_text,Máy ảnh kỹ thuật số Canon EOS R50 - Cũ đẹp,https://cellphones.com.vn/may-anh-ky-thuat-so-canon-eos-r50-cu-dep.html,Chưa có mô tả sạch.
+26,INFO,DESCRIPTION_EMPTY,description_text,iPhone 14 Pro Max 256GB - Cũ Đẹp,https://cellphones.com.vn/iphone-14-pro-max-256gb-cu-dep.html,Chưa có mô tả sạch.
+27,INFO,DESCRIPTION_EMPTY,description_text,Laptop ASUS Gaming ROG Zephyrus G14 GA403UV-QS170W - Cũ Trầy Xước,https://cellphones.com.vn/laptop-asus-gaming-rog-zephyrus-g14-ga403uv-qs170w-cu-tray-xuoc.html,Chưa có mô tả sạch.
+28,INFO,DESCRIPTION_EMPTY,description_text,iPad Air 11 inch M3 Wifi 128GB 2025 - Cũ Đẹp,https://cellphones.com.vn/apple-ipad-air-m3-wifi-128gb-2025-cu-dep.html,Chưa có mô tả sạch.
+29,INFO,DESCRIPTION_EMPTY,description_text,Máy ảnh kỹ thuật số Sony ZV-1 - Cũ trầy xước,https://cellphones.com.vn/may-anh-ky-thuat-so-sony-zv-1-tray-xuoc.html,Chưa có mô tả sạch.
+30,INFO,DESCRIPTION_EMPTY,description_text,iPhone 14 Pro Max 128GB - Cũ Trầy Xước,https://cellphones.com.vn/iphone-14-pro-max-cu-tray-xuoc.html,Chưa có mô tả sạch.
+31,INFO,DESCRIPTION_EMPTY,description_text,Laptop Asus VivoBook S 14 FLIP TP3402VA-LZ118W - Cũ Trầy Xước,https://cellphones.com.vn/laptop-asus-vivobook-s-14-flip-tp3402va-lz118w-cu-tray-xuoc.html,Chưa có mô tả sạch.
+32,INFO,DESCRIPTION_EMPTY,description_text,Samsung Galaxy Tab S9 FE WIFI 6GB 128GB - Cũ Đẹp,https://cellphones.com.vn/samsung-galaxy-tab-s9-fe-wifi-cu-dep.html,Chưa có mô tả sạch.
+33,INFO,DESCRIPTION_EMPTY,description_text,Máy ảnh kỹ thuật số Sony ZV-1 - Cũ đẹp,https://cellphones.com.vn/may-anh-ky-thuat-so-sony-zv-1-cu-dep.html,Chưa có mô tả sạch.
+34,INFO,DESCRIPTION_EMPTY,description_text,iPhone 15 Pro Max 512GB - Cũ Đẹp,https://cellphones.com.vn/iphone-15-pro-max-512gb-cu-dep.html,Chưa có mô tả sạch.
+35,INFO,DESCRIPTION_EMPTY,description_text,Laptop ASUS ExpertBook P1 P1403CVA-I516-50W - Cũ Xước Cấn,https://cellphones.com.vn/laptop-asus-expertbook-p1-p1403cva-i516-50w-8gb-cu-xuoc-can.html,Chưa có mô tả sạch.
+36,INFO,DESCRIPTION_EMPTY,description_text,iPad 10.2 2021 WiFi 64GB - Cũ đẹp,https://cellphones.com.vn/ipad-10-2-inch-2021-cu-dep.html,Chưa có mô tả sạch.
+37,INFO,DESCRIPTION_EMPTY,description_text,Máy Ảnh Kỹ Thuật Số Fujifilm X-T200 - Cũ Trầy Xước,https://cellphones.com.vn/may-anh-ky-thuat-so-fujifilm-x-t200-cu-tray-xuoc.html,Chưa có mô tả sạch.
+38,INFO,DESCRIPTION_EMPTY,description_text,iPhone 14 Pro Max 256GB - Cũ Trầy Xước,https://cellphones.com.vn/iphone-14-pro-max-256gb-cu-tray-xuoc.html,Chưa có mô tả sạch.
+39,INFO,DESCRIPTION_EMPTY,description_text,Laptop ASUS VivoBook 14 X1404ZA-NK075W - Cũ Trầy Xước,https://cellphones.com.vn/laptop-asus-vivobook-14-x1404za-nk075w-cu-tray-xuoc.html,Chưa có mô tả sạch.
+40,INFO,DESCRIPTION_EMPTY,description_text,Samsung Galaxy Tab S9 FE Plus WIFI 8GB 128GB - Cũ Xước Cấn,https://cellphones.com.vn/samsung-galaxy-tab-s9-fe-plus-wifi-cu-xuoc-can.html,Chưa có mô tả sạch.
+41,INFO,DESCRIPTION_EMPTY,description_text,Máy ảnh kỹ thuật số Sony ZV-1 II - Cũ trầy xước,https://cellphones.com.vn/may-anh-ky-thuat-so-sony-zv-1-ii-tray-xuoc.html,Chưa có mô tả sạch.
+43,INFO,DESCRIPTION_EMPTY,description_text,Laptop ASUS VivoBook 15 M1502NAQ-BQ031W - Cũ Đẹp,https://cellphones.com.vn/laptop-asus-vivobook-15-m1502naq-bq031w-cu-dep.html,Chưa có mô tả sạch.
+44,INFO,DESCRIPTION_EMPTY,description_text,Samsung Galaxy Tab S9 Wifi 8GB 128GB - Cũ Xước Cấn,https://cellphones.com.vn/samsung-galaxy-tab-s9-wifi-cu-xuoc-can.html,Chưa có mô tả sạch.
+45,INFO,DESCRIPTION_EMPTY,description_text,Máy ảnh kỹ thuật số Sony ZV-1F - Cũ trầy xước,https://cellphones.com.vn/may-anh-ky-thuat-so-sony-zv-1f-tray-xuoc.html,Chưa có mô tả sạch.
+46,INFO,DESCRIPTION_EMPTY,description_text,iPhone 14 Pro Max 1TB - Cũ Đẹp,https://cellphones.com.vn/iphone-14-pro-max-1tb-non-cu-dep.html,Chưa có mô tả sạch.
+47,INFO,DESCRIPTION_EMPTY,description_text,Laptop ASUS VivoBook S16 S3607AA-SH043W - Cũ Đẹp,https://cellphones.com.vn/laptop-asus-vivobook-s16-s3607aa-sh043w-cu-dep.html,Chưa có mô tả sạch.
+48,INFO,DESCRIPTION_EMPTY,description_text,iPad Air 11 inch M3 Wifi 128GB 2025 - Cũ trầy xước,https://cellphones.com.vn/apple-ipad-air-m3-wifi-128gb-2025-cu-tray-xuoc.html,Chưa có mô tả sạch.
+49,INFO,DESCRIPTION_EMPTY,description_text,Máy ảnh kỹ thuật số Canon EOS 1300D - Cũ trầy xước,https://cellphones.com.vn/may-anh-ky-thuat-so-canon-eos-1300d-cu-tray-xuoc.html,Chưa có mô tả sạch.
+50,INFO,DESCRIPTION_EMPTY,description_text,iPhone 17 Pro Max 256GB - Cũ Trầy Xước,https://cellphones.com.vn/iphone-17-pro-max-cu-tray-xuoc.html,Chưa có mô tả sạch.
+51,INFO,DESCRIPTION_EMPTY,description_text,Laptop ASUS Vivobook 15X OLED A1503ZA-L1352W - Cũ Xước Cấn,https://cellphones.com.vn/laptop-asus-vivobook-15x-oled-a1503za-l1352w-cu-xuoc-can.html,Chưa có mô tả sạch.
+52,INFO,DESCRIPTION_EMPTY,description_text,Samsung Galaxy Tab S9 FE WIFI 6GB 128GB - Cũ Xước Cấn,https://cellphones.com.vn/samsung-galaxy-tab-s9-fe-wifi-cu-xuoc-can.html,Chưa có mô tả sạch.
+53,INFO,DESCRIPTION_EMPTY,description_text,Máy ảnh kỹ thuật số Canon EOS 5D IV - Cũ đẹp,https://cellphones.com.vn/may-anh-ky-thuat-so-canon-eos-5d-iv-cu-dep.html,Chưa có mô tả sạch.
+54,INFO,DESCRIPTION_EMPTY,description_text,iPhone 16 Pro Max 256GB - Cũ Trầy Xước,https://cellphones.com.vn/iphone-16-pro-max256gb-cu-tray-xuoc.html,Chưa có mô tả sạch.
+55,INFO,DESCRIPTION_EMPTY,description_text,Laptop ASUS Vivobook 14 X1404VA-EB509W - Cũ Đẹp,https://cellphones.com.vn/laptop-asus-vivobook-14-x1404va-eb509w-cu-dep.html,Chưa có mô tả sạch.
+56,INFO,DESCRIPTION_EMPTY,description_text,Samsung Galaxy Tab S9 FE WIFI 6GB 128GB - Cũ Trầy Xước,https://cellphones.com.vn/samsung-galaxy-tab-s9-fe-wifi-cu-tray-xuoc.html,Chưa có mô tả sạch.
+57,INFO,DESCRIPTION_EMPTY,description_text,Máy ảnh kỹ thuật số Sony A6000 - Cũ đẹp,https://cellphones.com.vn/may-anh-ky-thuat-so-sony-a6000-cu-dep.html,Chưa có mô tả sạch.
+58,INFO,DESCRIPTION_EMPTY,description_text,iPhone 14 Pro Max 512GB - Cũ Đẹp,https://cellphones.com.vn/iphone-14-pro-max-512gb-cu-dep.html,Chưa có mô tả sạch.
+59,INFO,DESCRIPTION_EMPTY,description_text,Laptop Asus VivoBook A415EA-AM1637W - Cũ Xước Cấn,https://cellphones.com.vn/laptop-asus-vivobook-a415ea-i5-am1637w-cu-xuoc-can.html,Chưa có mô tả sạch.
+59,REVIEW,LAPTOP_STORAGE_UNPARSED,storage_gb,Laptop Asus VivoBook A415EA-AM1637W - Cũ Xước Cấn,https://cellphones.com.vn/laptop-asus-vivobook-a415ea-i5-am1637w-cu-xuoc-can.html,"{""Ổ cứng"": ""512 GB SSD NVMe PCIe (Có thể tháo ra, lắp thanh khác tối đa 1 TB)""}"
+60,INFO,DESCRIPTION_EMPTY,description_text,Máy ảnh kỹ thuật số Canon EOS M50 - Cũ trầy xước,https://cellphones.com.vn/may-anh-ky-thuat-so-canon-eos-m50-tray-xuoc.html,Chưa có mô tả sạch.
+61,INFO,DESCRIPTION_EMPTY,description_text,iPhone 13 Pro Max 128GB - Cũ trầy xước,https://cellphones.com.vn/iphone-13-pro-max-128gb-cu-tray-xuoc.html,Chưa có mô tả sạch.
+62,INFO,DESCRIPTION_EMPTY,description_text,Laptop Gaming Acer Aspire 7 A715-42G-R05G NH.QAYSV.007 - Cũ Trầy Xước,https://cellphones.com.vn/laptop-acer-gaming-aspire-7-a715-42g-r05g-cu-tray-xuoc.html,Chưa có mô tả sạch.
+62,REVIEW,LAPTOP_STORAGE_UNPARSED,storage_gb,Laptop Gaming Acer Aspire 7 A715-42G-R05G NH.QAYSV.007 - Cũ Trầy Xước,https://cellphones.com.vn/laptop-acer-gaming-aspire-7-a715-42g-r05g-cu-tray-xuoc.html,"{""Ổ cứng"": ""512GB SSD PCIe NVMe (nâng cấp tối đa 1TB SSD)""}"
+63,INFO,DESCRIPTION_EMPTY,description_text,Samsung Galaxy Tab S9 FE Plus WIFI 8GB 128GB - Cũ Trầy Xước,https://cellphones.com.vn/samsung-galaxy-tab-s9-fe-plus-wifi-cu-tray-xuoc.html,Chưa có mô tả sạch.
+64,INFO,DESCRIPTION_EMPTY,description_text,Máy ảnh kỹ thuật số Sony A6000 - Cũ trầy xước,https://cellphones.com.vn/may-anh-ky-thuat-so-sony-a6000-tray-xuoc.html,Chưa có mô tả sạch.
+65,INFO,DESCRIPTION_EMPTY,description_text,iPhone 17 Pro Max 256GB - Cũ Xước Cấn,https://cellphones.com.vn/iphone-17-pro-max-cu-xuoc-can.html,Chưa có mô tả sạch.
+66,INFO,DESCRIPTION_EMPTY,description_text,Laptop Acer Nitro V ANV15-41-R2UP NH.QPGSV.004 - Cũ Xước Cấn,https://cellphones.com.vn/laptop-acer-nitro-v-anv15-41-r2up-cu-xuoc-can.html,Chưa có mô tả sạch.
+66,REVIEW,LAPTOP_STORAGE_UNPARSED,storage_gb,Laptop Acer Nitro V ANV15-41-R2UP NH.QPGSV.004 - Cũ Xước Cấn,https://cellphones.com.vn/laptop-acer-nitro-v-anv15-41-r2up-cu-xuoc-can.html,"{""Ổ cứng"": ""512GB PCIe NVMe SSD (nâng cấp tối đa 4 TB SSD)""}"
+67,INFO,DESCRIPTION_EMPTY,description_text,iPhone 15 Pro Max 512GB - Cũ Trầy Xước,https://cellphones.com.vn/iphone-15-pro-max-512gb-cu-tray-xuoc.html,Chưa có mô tả sạch.
+68,INFO,DESCRIPTION_EMPTY,description_text,Laptop Gaming Acer Nitro 5 Tiger AN515-58-52SP NH.QFHSV.001 - Cũ Trầy Xước,https://cellphones.com.vn/laptop-gaming-acer-nitro-5-tiger-an515-58-52sp-001-16gb-cu-tray-xuoc.html,Chưa có mô tả sạch.
+68,REVIEW,LAPTOP_STORAGE_UNPARSED,storage_gb,Laptop Gaming Acer Nitro 5 Tiger AN515-58-52SP NH.QFHSV.001 - Cũ Trầy Xước,https://cellphones.com.vn/laptop-gaming-acer-nitro-5-tiger-an515-58-52sp-001-16gb-cu-tray-xuoc.html,"{""Ổ cứng"": ""512 GB SSD NVMe PCIe (Có thể tháo ra, lắp thanh khác tối đa 1TB)""}"
+69,INFO,DESCRIPTION_EMPTY,description_text,Samsung Galaxy Tab S9 FE Plus WIFI 8GB 128GB - Cũ Đẹp,https://cellphones.com.vn/samsung-galaxy-tab-s9-fe-plus-wifi-cu-dep.html,Chưa có mô tả sạch.
+70,INFO,DESCRIPTION_EMPTY,description_text,Máy ảnh kỹ thuật số Canon EOS 3000D - Cũ Trầy Xước,https://cellphones.com.vn/may-anh-ky-thuat-so-canon-eos-3000d-cu-tray-xuoc.html,Chưa có mô tả sạch.
+71,INFO,DESCRIPTION_EMPTY,description_text,iPhone 15 Pro Max 1TB - Cũ Đẹp,https://cellphones.com.vn/iphone-15-pro-max-1tb-cu-dep.html,Chưa có mô tả sạch.
+72,INFO,DESCRIPTION_EMPTY,description_text,Laptop Gaming Acer Nitro V 15 ProPanel ANV15-41-R7AP - Cũ Trầy Xước,https://cellphones.com.vn/laptop-gaming-acer-nitro-v-anv15-41-r7ap-cu-tray-xuoc.html,Chưa có mô tả sạch.
+72,REVIEW,LAPTOP_STORAGE_UNPARSED,storage_gb,Laptop Gaming Acer Nitro V 15 ProPanel ANV15-41-R7AP - Cũ Trầy Xước,https://cellphones.com.vn/laptop-gaming-acer-nitro-v-anv15-41-r7ap-cu-tray-xuoc.html,"{""Ổ cứng"": ""512GB PCIe NVMe SSD, (Nâng cấp tối đa 4TB PCIe Gen4 NVMe SSD​)""}"
+73,INFO,DESCRIPTION_EMPTY,description_text,iPad mini 7 2024 Wifi 128GB - Cũ Đẹp,https://cellphones.com.vn/ipad-mini-7-128gb-cu-dep.html,Chưa có mô tả sạch.
+74,INFO,DESCRIPTION_EMPTY,description_text,Máy ảnh kỹ thuật số Sony ZV-1F - Cũ xước cấn,https://cellphones.com.vn/may-anh-ky-thuat-so-sony-zv-1f-xuoc-can.html,Chưa có mô tả sạch.
+75,INFO,DESCRIPTION_EMPTY,description_text,iPhone 16 Pro Max 256GB - Cũ Xước Cấn,https://cellphones.com.vn/iphone-16-pro-max256gb-cu-xuoc-can.html,Chưa có mô tả sạch.
+76,INFO,DESCRIPTION_EMPTY,description_text,Laptop Acer Aspire Lite 16 GEN 2 AL16-52P-76DU NX.J2SSV.005 - Cũ Xước Cấn,https://cellphones.com.vn/laptop-acer-aspire-lite-16-gen-2-al16-52p-76du-nxj2ssv005-cu-xuoc-can.html,Chưa có mô tả sạch.
+76,REVIEW,LAPTOP_STORAGE_UNPARSED,storage_gb,Laptop Acer Aspire Lite 16 GEN 2 AL16-52P-76DU NX.J2SSV.005 - Cũ Xước Cấn,https://cellphones.com.vn/laptop-acer-aspire-lite-16-gen-2-al16-52p-76du-nxj2ssv005-cu-xuoc-can.html,"{""Ổ cứng"": ""512 GB SSD NVMe PCIe (Có thể tháo ra, lắp thanh khác tối đa 2 TB)""}"
+77,INFO,DESCRIPTION_EMPTY,description_text,iPad mini 7 2024 Wifi 256GB - Cũ Đẹp,https://cellphones.com.vn/ipad-mini-7-256gb-cu-dep.html,Chưa có mô tả sạch.
+78,INFO,DESCRIPTION_EMPTY,description_text,Máy ảnh kỹ thuật số Sony ZV-1 II - Cũ xước cấn,https://cellphones.com.vn/may-anh-ky-thuat-so-sony-zv-1-ii-xuoc-can.html,Chưa có mô tả sạch.
+79,INFO,DESCRIPTION_EMPTY,description_text,Laptop Acer Gaming Nitro ProPanel ANV15-52-59AA NH.QZ9SV.002 - Cũ Trầy Xước,https://cellphones.com.vn/laptop-acer-gaming-nitro-v-15-propanel-anv15-52-59aa-nhqz9sv002-16gb-cu-tray-xuoc.html,Chưa có mô tả sạch.
+79,REVIEW,LAPTOP_STORAGE_UNPARSED,storage_gb,Laptop Acer Gaming Nitro ProPanel ANV15-52-59AA NH.QZ9SV.002 - Cũ Trầy Xước,https://cellphones.com.vn/laptop-acer-gaming-nitro-v-15-propanel-anv15-52-59aa-nhqz9sv002-16gb-cu-tray-xuoc.html,"{""Ổ cứng"": ""512GB PCIe NVMe SSD (Nâng cấp tối đa 2TB)""}"
+80,INFO,DESCRIPTION_EMPTY,description_text,iPad Pro M4 13 inch 5G 256GB - Cũ Đẹp,https://cellphones.com.vn/ipad-pro-m4-13-inch-5g-cu-dep.html,Chưa có mô tả sạch.
+81,INFO,DESCRIPTION_EMPTY,description_text,Laptop Acer Swift 3 SF314-43-R4X3 NX.AB1SV.004 - Cũ Xước Cấn,https://cellphones.com.vn/laptop-acer-swift-3-sf314-43-r4x3-cu-xuoc-can.html,Chưa có mô tả sạch.
+82,INFO,DESCRIPTION_EMPTY,description_text,iPad Pro M4 13 inch 5G 1TB - Cũ Đẹp,https://cellphones.com.vn/ipad-pro-m4-13-inch-1tb-5g-ch-cu-dep.html,Chưa có mô tả sạch.
+83,INFO,DESCRIPTION_EMPTY,description_text,iPhone 14 Pro Max 128GB - Cũ Xước Cấn,https://cellphones.com.vn/iphone-14-pro-max-cu-xuoc-can.html,Chưa có mô tả sạch.
+84,INFO,DESCRIPTION_EMPTY,description_text,Laptop Acer Gaming Aspire 7 A715-76-53PJ - Cũ Xước Cấn,https://cellphones.com.vn/laptop-acer-gaming-aspire-7-a715-76-53pj-cu-xuoc-can.html,Chưa có mô tả sạch.
+84,REVIEW,LAPTOP_STORAGE_UNPARSED,storage_gb,Laptop Acer Gaming Aspire 7 A715-76-53PJ - Cũ Xước Cấn,https://cellphones.com.vn/laptop-acer-gaming-aspire-7-a715-76-53pj-cu-xuoc-can.html,"{""Ổ cứng"": ""512GB PCIe NVMe SSD (Nâng cấp tối đa 1 TB SSD PCIe Gen4, 16 Gb/s, NVMe)""}"
+85,INFO,DESCRIPTION_EMPTY,description_text,iPad Pro chip M5 13 inch 5G 256GB - Cũ đẹp,https://cellphones.com.vn/ipad-pro-m5-13-inch-5g-256gb-cu-dep.html,Chưa có mô tả sạch.
+86,INFO,DESCRIPTION_EMPTY,description_text,Máy ảnh kỹ thuật số Canon EOS R50 - Cũ trầy xước,https://cellphones.com.vn/may-anh-ky-thuat-so-canon-eos-r50-tray-xuoc.html,Chưa có mô tả sạch.
+87,INFO,DESCRIPTION_EMPTY,description_text,Laptop Gaming Acer Nitro V ANV15-51-72VS NH.QNASV.004 - Cũ Trầy Xước,https://cellphones.com.vn/laptop-gaming-acer-nitro-v-anv15-51-72vs-cu-tray-xuoc.html,Chưa có mô tả sạch.
+87,REVIEW,LAPTOP_STORAGE_UNPARSED,storage_gb,Laptop Gaming Acer Nitro V ANV15-51-72VS NH.QNASV.004 - Cũ Trầy Xước,https://cellphones.com.vn/laptop-gaming-acer-nitro-v-anv15-51-72vs-cu-tray-xuoc.html,"{""Ổ cứng"": ""512GB PCIe NVMe SSD (nâng cấp tối đa 2TB)""}"
+88,INFO,DESCRIPTION_EMPTY,description_text,iPad Pro M4 11 inch Wifi 256GB - Cũ Đẹp,https://cellphones.com.vn/ipad-pro-m4-11-inch-2024-cu-dep.html,Chưa có mô tả sạch.
+89,INFO,DESCRIPTION_EMPTY,description_text,Máy Ảnh Kỹ Thuật Số Fujifilm X-T200 - Cũ Đẹp,https://cellphones.com.vn/may-anh-ky-thuat-so-fujifilm-x-t200-cu-dep.html,Chưa có mô tả sạch.
+90,INFO,DESCRIPTION_EMPTY,description_text,iPhone 15 Pro Max 256GB - Cũ Xước Cấn,https://cellphones.com.vn/iphone-15-pro-max-256gb-cu-xuoc-can.html,Chưa có mô tả sạch.
+91,INFO,DESCRIPTION_EMPTY,description_text,Laptop Gaming Acer Nitro V ANV15-51-57B2 NH.QN8SV.001 V2 - Cũ Trầy Xước,https://cellphones.com.vn/laptop-gaming-acer-nitro-v-anv15-51-57b2-nhqn8sv001-v2-cu-tray-xuoc.html,Chưa có mô tả sạch.
+91,REVIEW,LAPTOP_STORAGE_UNPARSED,storage_gb,Laptop Gaming Acer Nitro V ANV15-51-57B2 NH.QN8SV.001 V2 - Cũ Trầy Xước,https://cellphones.com.vn/laptop-gaming-acer-nitro-v-anv15-51-57b2-nhqn8sv001-v2-cu-tray-xuoc.html,"{""Ổ cứng"": ""512GB PCIe NVMe SED SSD (nâng cấp tối đa 2 TB Gen4, 16 Gb/s, NVMe)""}"
+92,INFO,DESCRIPTION_EMPTY,description_text,iPad 10.2 2021 WiFi 64GB - Cũ Xước Cấn,https://cellphones.com.vn/ipad-10-2-inch-2021-cu-xuoc-can.html,Chưa có mô tả sạch.
+93,INFO,DESCRIPTION_EMPTY,description_text,Máy ảnh kỹ thuật số Sony A6000 - Cũ xước cấn,https://cellphones.com.vn/may-anh-ky-thuat-so-sony-a6000-xuoc-can.html,Chưa có mô tả sạch.
+94,INFO,DESCRIPTION_EMPTY,description_text,Laptop Dell Vostro 3400 P132G004 - Cũ Xước Cấn,https://cellphones.com.vn/laptop-dell-vostro-3400-p132g004-i5-1135g7-cu-xuoc-can.html,Chưa có mô tả sạch.
+95,INFO,DESCRIPTION_EMPTY,description_text,iPad Air 11 inch M4 Wifi 128GB 2026 - Cũ đẹp,https://cellphones.com.vn/apple-ipad-air-m4-11-inch-128gb-wifi-cu-dep.html,Chưa có mô tả sạch.
+96,INFO,DESCRIPTION_EMPTY,description_text,Máy ảnh kỹ thuật số Canon EOS M50 - Cũ xước cấn,https://cellphones.com.vn/may-anh-ky-thuat-so-canon-eos-m50-xuoc-can.html,Chưa có mô tả sạch.
+97,INFO,DESCRIPTION_EMPTY,description_text,Laptop Dell Vostro 3530 2H1TPI5 - Cũ Xước Cấn,https://cellphones.com.vn/laptop-dell-vostro-3530-2h1tpi5-16gb-cu-xuoc-can.html,Chưa có mô tả sạch.
+97,REVIEW,LAPTOP_STORAGE_UNPARSED,storage_gb,Laptop Dell Vostro 3530 2H1TPI5 - Cũ Xước Cấn,https://cellphones.com.vn/laptop-dell-vostro-3530-2h1tpi5-16gb-cu-xuoc-can.html,"{""Ổ cứng"": ""512GB SSD (1 Slot SSD Tối đa 1TB)""}"
+98,INFO,DESCRIPTION_EMPTY,description_text,iPad mini 7 2024 Wifi 128GB - Cũ Xước Cấn,https://cellphones.com.vn/ipad-mini-7-128gb-cu-xuoc-can.html,Chưa có mô tả sạch.
+99,INFO,DESCRIPTION_EMPTY,description_text,Máy ảnh kỹ thuật số Canon EOS M50 - Cũ đẹp,https://cellphones.com.vn/may-anh-ky-thuat-so-canon-eos-m50-cu-dep.html,Chưa có mô tả sạch.
+100,INFO,DESCRIPTION_EMPTY,description_text,Laptop Dell Insprion 14 5430 P171G001 - Cũ Xước Cấn,https://cellphones.com.vn/laptop-dell-inspiron-14-5430-p171g001-i5-1340p-16gb-cu-xuoc-can.html,Chưa có mô tả sạch.
+101,INFO,DESCRIPTION_EMPTY,description_text,Samsung Galaxy Tab S9 Wifi 8GB 128GB - Cũ Trầy Xước,https://cellphones.com.vn/samsung-galaxy-tab-s9-wifi-cu-tray-xuoc.html,Chưa có mô tả sạch.
+102,INFO,DESCRIPTION_EMPTY,description_text,Laptop Dell Inspiron 16 5640 C7U161W11IBU - Cũ Trầy Xước,https://cellphones.com.vn/laptop-dell-inspiron-16-5640-c7u161w11ibu-cu-tray-xuoc.html,Chưa có mô tả sạch.
+103,INFO,DESCRIPTION_EMPTY,description_text,Samsung Galaxy Tab S8 Ultra - Cũ Xước Cấn,https://cellphones.com.vn/samsung-galaxy-tab-s8-ultra-cu-xuoc-can.html,Chưa có mô tả sạch.
+104,INFO,DESCRIPTION_EMPTY,description_text,Laptop Dell 15 DC15255 DC5R5973W1 - Cũ Trầy Xước,https://cellphones.com.vn/laptop-dell-15-dc15255-dc5r5973w1-cu-tray-xuoc.html,Chưa có mô tả sạch.
+104,REVIEW,LAPTOP_STORAGE_UNPARSED,storage_gb,Laptop Dell 15 DC15255 DC5R5973W1 - Cũ Trầy Xước,https://cellphones.com.vn/laptop-dell-15-dc15255-dc5r5973w1-cu-tray-xuoc.html,"{""Ổ cứng"": ""512GB M.2 PCIe NVMe (nâng cấp tối đa 1TB)""}"
+105,INFO,DESCRIPTION_EMPTY,description_text,Samsung Galaxy Tab S9 5G 12GB 256GB - Cũ Đẹp,https://cellphones.com.vn/samsung-galaxy-tab-s9-12gb-256gb-cu-dep.html,Chưa có mô tả sạch.
+106,INFO,DESCRIPTION_EMPTY,description_text,Máy ảnh kỹ thuật số Sony ZV-1 - Cũ xước cấn,https://cellphones.com.vn/may-anh-ky-thuat-so-sony-zv-1-xuoc-can.html,Chưa có mô tả sạch.
+107,INFO,DESCRIPTION_EMPTY,description_text,Laptop Dell Vostro 3400 70234073 - Cũ Đẹp,https://cellphones.com.vn/laptop-dell-vostro-3400-70234073-cu-dep.html,Chưa có mô tả sạch.
+108,INFO,DESCRIPTION_EMPTY,description_text,Samsung Galaxy Tab S10 FE Plus Wifi 8GB 128GB - Cũ Đẹp,https://cellphones.com.vn/may-tinh-bang-samsung-galaxy-tab-s10-fe-plus-wifi-cu-dep.html,Chưa có mô tả sạch.
+109,INFO,DESCRIPTION_EMPTY,description_text,Máy ảnh kỹ thuật số Sony ZV-E10 - Cũ đẹp,https://cellphones.com.vn/may-anh-ky-thuat-so-sony-zv-e10-cu-dep.html,Chưa có mô tả sạch.
+110,INFO,DESCRIPTION_EMPTY,description_text,iPhone 15 Plus 128GB - Cũ Xước Cấn,https://cellphones.com.vn/iphone-15-plus-cu-xuoc-can.html,Chưa có mô tả sạch.
+111,INFO,DESCRIPTION_EMPTY,description_text,Laptop Dell Inspiron 15 3520 25P2312 - Cũ Đẹp,https://cellphones.com.vn/laptop-dell-inspiron-15-3520-25p2312-16gb-cu-dep.html,Chưa có mô tả sạch.
+111,REVIEW,LAPTOP_STORAGE_UNPARSED,storage_gb,Laptop Dell Inspiron 15 3520 25P2312 - Cũ Đẹp,https://cellphones.com.vn/laptop-dell-inspiron-15-3520-25p2312-16gb-cu-dep.html,"{""Ổ cứng"": ""512GB SSD PCIe (M.2 2230) - combo M.2 2230/2280""}"
+112,INFO,DESCRIPTION_EMPTY,description_text,Samsung Galaxy Tab S9 Ultra 12GB 256GB - Cũ Đẹp,https://cellphones.com.vn/samsung-galaxy-tab-s9-ultra-12gb-256gb-cu-dep.html,Chưa có mô tả sạch.
+113,INFO,DESCRIPTION_EMPTY,description_text,Máy ảnh kỹ thuật số Sony A6400 - Cũ đẹp,https://cellphones.com.vn/may-anh-ky-thuat-so-sony-a6400-cu-dep.html,Chưa có mô tả sạch.
+114,INFO,DESCRIPTION_EMPTY,description_text,iPhone 15 Plus 128GB - Cũ Trầy Xước,https://cellphones.com.vn/iphone-15-plus-cu-tray-xuoc.html,Chưa có mô tả sạch.
+115,INFO,DESCRIPTION_EMPTY,description_text,Laptop HP Pavilion 15-EG0072TU 2P1N3PA - Cũ Trầy Xước,https://cellphones.com.vn/laptop-hp-pavilion-15-eg0072tu-cu-tray-xuoc.html,Chưa có mô tả sạch.
+116,INFO,DESCRIPTION_EMPTY,description_text,Samsung Galaxy Tab S11 5G 12GB 256GB - Cũ đẹp,https://cellphones.com.vn/may-tinh-bang-samsung-galaxy-tab-s11-5g-12gb-256gb-cu-dep.html,Chưa có mô tả sạch.
+117,INFO,DESCRIPTION_EMPTY,description_text,Máy ảnh kỹ thuật số Sony A6300 - Cũ trầy xước,https://cellphones.com.vn/may-anh-ky-thuat-so-sony-a6300-tray-xuoc.html,Chưa có mô tả sạch.
+118,INFO,DESCRIPTION_EMPTY,description_text,Laptop HP 15-FD0083TU 8D736PA - Cũ Trầy Xước,https://cellphones.com.vn/laptop-hp-15-fd0083tu-8d736pa-cu-tray-xuoc.html,Chưa có mô tả sạch.
+119,INFO,DESCRIPTION_EMPTY,description_text,Samsung Galaxy Tab S9 Plus 5G 12GB 512GB - Cũ Đẹp,https://cellphones.com.vn/samsung-galaxy-tab-s9-plus-512g-cu-dep.html,Chưa có mô tả sạch.
+120,INFO,DESCRIPTION_EMPTY,description_text,Laptop HP Pavilion 15-EG0541TU 4P5G8PA - Cũ Xước Cấn,https://cellphones.com.vn/laptop-hp-pavilion-15-eg0541tu-4p5g8pa-cu-xuoc-can.html,Chưa có mô tả sạch.
+121,INFO,DESCRIPTION_EMPTY,description_text,Samsung Galaxy Tab S10 FE Plus Wifi 8GB 128GB - Cũ trầy xước,https://cellphones.com.vn/may-tinh-bang-samsung-galaxy-tab-s10-fe-plus-wifi-cu-tray-xuoc.html,Chưa có mô tả sạch.
+122,INFO,DESCRIPTION_EMPTY,description_text,Laptop HP 15-FC0086AU A6VV9PA - Cũ Trầy Xước,https://cellphones.com.vn/laptop-hp-15-fc0086au-a6vv9pa-cu-tray-xuoc.html,Chưa có mô tả sạch.
+123,INFO,DESCRIPTION_EMPTY,description_text,iPhone 14 Plus 128GB - Cũ Xước Cấn,https://cellphones.com.vn/iphone-14-plus-cu-xuoc-can.html,Chưa có mô tả sạch.
+124,INFO,DESCRIPTION_EMPTY,description_text,Laptop HP OmniBook 5 16-AG1175 B9DX9UA - Cũ Xước Cấn,https://cellphones.com.vn/laptop-hp-omnibook-5-16-ag1175-b9dx9ua-cu-xuoc-can.html,Chưa có mô tả sạch.
+125,INFO,DESCRIPTION_EMPTY,description_text,Samsung Galaxy Tab S10 Plus Wifi 12GB 256GB - Cũ Đẹp,https://cellphones.com.vn/may-tinh-bang-samsung-galaxy-tab-s10-plus-wifi-cu-dep.html,Chưa có mô tả sạch.
+126,INFO,DESCRIPTION_EMPTY,description_text,iPhone 14 Plus 128GB - Cũ Trầy Xước,https://cellphones.com.vn/iphone-14-plus-cu-tray-xuoc.html,Chưa có mô tả sạch.
+127,INFO,DESCRIPTION_EMPTY,description_text,Laptop HP Victus 15-FA2731TX B85LNPA - Cũ Trầy Xước,https://cellphones.com.vn/laptop-hp-victus-15-fa2731tx-b85lnpa-cu-tray-xuoc.html,Chưa có mô tả sạch.
+128,INFO,DESCRIPTION_EMPTY,description_text,Samsung Galaxy Tab S8 Ultra - Cũ đẹp,https://cellphones.com.vn/samsung-galaxy-tab-s8-ultra-cu-dep.html,Chưa có mô tả sạch.
+129,INFO,DESCRIPTION_EMPTY,description_text,Laptop HP 14‑EM0023AU D0BG7PA - Cũ Xước Cấn,https://cellphones.com.vn/laptop-hp-14-em0023au-d0bg7pa-cu-xuoc-can.html,Chưa có mô tả sạch.
+130,INFO,DESCRIPTION_EMPTY,description_text,Samsung Galaxy Tab S9 Wifi 8GB 128GB - Cũ Đẹp,https://cellphones.com.vn/samsung-galaxy-tab-s9-wifi-cu-dep.html,Chưa có mô tả sạch.
+131,INFO,DESCRIPTION_EMPTY,description_text,Laptop HP Pavilion 15-CS3119TX 9FN16PA - Cũ Trầy Xước,https://cellphones.com.vn/laptop-hp-pavilion-15-cs3119tx-9fn16pa-cu-tray-xuoc.html,Chưa có mô tả sạch.
+132,INFO,DESCRIPTION_EMPTY,description_text,iPhone 14 Pro Max 256GB - Cũ Xước Cấn,https://cellphones.com.vn/iphone-14-pro-max-256gb-cu-xuoc-can.html,Chưa có mô tả sạch.
+133,INFO,DESCRIPTION_EMPTY,description_text,Laptop HP 14-ep1201TU D0BH0PA - Cũ Đẹp,https://cellphones.com.vn/laptop-hp-14-ep1201tu-d0bh0pa-cu-dep.html,Chưa có mô tả sạch.
+134,INFO,DESCRIPTION_EMPTY,description_text,Samsung Galaxy Tab S8 Ultra - Cũ Trầy Xước,https://cellphones.com.vn/samsung-galaxy-tab-s8-ultra-cu-tray-xuoc.html,Chưa có mô tả sạch.
+135,INFO,DESCRIPTION_EMPTY,description_text,Laptop HP 15-FD1289TU C2CV8PA - Cũ Đẹp,https://cellphones.com.vn/laptop-hp-15-fd1289tu-c2cv8pa-cu-dep.html,Chưa có mô tả sạch.
+136,INFO,DESCRIPTION_EMPTY,description_text,Samsung Galaxy Tab S9 5G 12GB 256GB - Cũ Xước Cấn,https://cellphones.com.vn/samsung-galaxy-tab-s9-12gb-256gb-cu-xuoc-can.html,Chưa có mô tả sạch.
+137,INFO,DESCRIPTION_EMPTY,description_text,iPhone 15 Pro Max 512GB - Cũ Xước Cấn,https://cellphones.com.vn/iphone-15-pro-max-512gb-cu-xuoc-can.html,Chưa có mô tả sạch.
+138,INFO,DESCRIPTION_EMPTY,description_text,Laptop HP 245 G10 B8PF9AT - Cũ Đẹp,https://cellphones.com.vn/laptop-hp-245-g10-b8pf9at-cu-dep.html,Chưa có mô tả sạch.
+139,INFO,DESCRIPTION_EMPTY,description_text,Samsung Galaxy Tab S9 Ultra 12GB 256GB - Cũ Xước Cấn,https://cellphones.com.vn/samsung-galaxy-tab-s9-ultra-12gb-256gb-cu-xuoc-can.html,Chưa có mô tả sạch.
+140,INFO,DESCRIPTION_EMPTY,description_text,Laptop MSI Gaming Thin 15 B12UCX-2046VN - Cũ Đẹp,https://cellphones.com.vn/laptop-msi-gaming-thin-15-b12ucx-2046vn-cu-dep.html,Chưa có mô tả sạch.
+140,REVIEW,LAPTOP_STORAGE_UNPARSED,storage_gb,Laptop MSI Gaming Thin 15 B12UCX-2046VN - Cũ Đẹp,https://cellphones.com.vn/laptop-msi-gaming-thin-15-b12ucx-2046vn-cu-dep.html,"{""Ổ cứng"": ""512 GB SSD NVMe PCIe Gen 4.0Hỗ trợ khe cắm HDD SATA 2.5 inch mở rộng""}"
+141,INFO,DESCRIPTION_EMPTY,description_text,Apple iPad Air 10.9 2022 M1 WiFi 64GB - Cũ Đẹp,https://cellphones.com.vn/ipad-air-10-9-wifi-64gb-2022-cu-dep.html,Chưa có mô tả sạch.
+142,INFO,DESCRIPTION_EMPTY,description_text,iPhone 14 Pro Max 1TB - Cũ Xước Cấn,https://cellphones.com.vn/iphone-14-pro-max-1tb-non-cu-xuoc-can.html,Chưa có mô tả sạch.
+143,INFO,DESCRIPTION_EMPTY,description_text,Laptop MSI Gaming GF63 12VE-460VN - Cũ Trầy Xước,https://cellphones.com.vn/laptop-msi-gaming-gf63-12ve-460vn-16gb-512gb-cu-tray-xuoc.html,Chưa có mô tả sạch.
+143,REVIEW,LAPTOP_STORAGE_UNPARSED,storage_gb,Laptop MSI Gaming GF63 12VE-460VN - Cũ Trầy Xước,https://cellphones.com.vn/laptop-msi-gaming-gf63-12ve-460vn-16gb-512gb-cu-tray-xuoc.html,"{""Ổ cứng"": ""512 GB SSD NVMe PCIe Gen 4.0Hỗ trợ khe cắm HDD SATA 2.5 inch mở rộng""}"
+144,INFO,DESCRIPTION_EMPTY,description_text,Apple iPad Air 10.9 2022 M1 WiFi 64GB - Cũ Trầy Xước,https://cellphones.com.vn/ipad-air-10-9-wifi-64gb-2022-cu-tray-xuoc.html,Chưa có mô tả sạch.
+145,INFO,DESCRIPTION_EMPTY,description_text,iPhone 14 Pro Max 1TB - Cũ Trầy Xước,https://cellphones.com.vn/iphone-14-pro-max-1tb-non-cu-tray-xuoc.html,Chưa có mô tả sạch.
+146,INFO,DESCRIPTION_EMPTY,description_text,Laptop MSI Modern 14 C12MO-660VN - Cũ Trầy Xước,https://cellphones.com.vn/laptop-msi-modern-14-c12mo-660vn-cu-tray-xuoc.html,Chưa có mô tả sạch.
+147,INFO,DESCRIPTION_EMPTY,description_text,iPad Air 11 inch M3 5G 256GB 2025 - Cũ Đẹp,https://cellphones.com.vn/ipad-air-m3-11-inch-256gb-5g-cu-dep.html,Chưa có mô tả sạch.
+148,INFO,DESCRIPTION_EMPTY,description_text,iPhone 14 Pro Max 512GB - Cũ Xước Cấn,https://cellphones.com.vn/iphone-14-pro-max-512gb-cu-xuoc-can.html,Chưa có mô tả sạch.
+149,INFO,DESCRIPTION_EMPTY,description_text,Laptop MSI Gaming GF63 12UC-887VN - Cũ Trầy Xước,https://cellphones.com.vn/laptop-msi-gaming-gf63-12uc-887vn-16gb-cu-tray-xuoc.html,Chưa có mô tả sạch.
+150,INFO,DESCRIPTION_EMPTY,description_text,iPad Air 11 inch M4 Wifi 256GB 2026 - Cũ xước cấn,https://cellphones.com.vn/apple-ipad-air-m4-11-inch-256gb-wifi-cu-xuoc-can.html,Chưa có mô tả sạch.
+151,INFO,DESCRIPTION_EMPTY,description_text,iPhone 14 Pro Max 512GB - Cũ Trầy Xước,https://cellphones.com.vn/iphone-14-pro-max-512gb-cu-tray-xuoc.html,Chưa có mô tả sạch.
+152,INFO,DESCRIPTION_EMPTY,description_text,Laptop MSI Gaming BRAVO 15 A4DCR-270VN - Cũ Xước Cấn,https://cellphones.com.vn/laptop-msi-gaming-bravo-15-a4dcr-cu-xuoc-can.html,Chưa có mô tả sạch.
+153,INFO,DESCRIPTION_EMPTY,description_text,iPad Air 11 inch M3 5G 128GB 2025 - Cũ Trầy Xước,https://cellphones.com.vn/ipad-air-m3-11-inch-5g-cu-tray-xuoc.html,Chưa có mô tả sạch.
+154,INFO,DESCRIPTION_EMPTY,description_text,iPhone 13 Pro Max 128GB - Cũ Xước Cấn,https://cellphones.com.vn/iphone-13-pro-max-128gb-cu-xuoc-can.html,Chưa có mô tả sạch.
+155,INFO,DESCRIPTION_EMPTY,description_text,Laptop MSI Gaming GF63 Thin 11UD - 628VN - Cũ Xước Cấn,https://cellphones.com.vn/laptop-msi-gaming-gf63-thin-11ud-628vn-cu-xuoc-can.html,Chưa có mô tả sạch.
+156,INFO,DESCRIPTION_EMPTY,description_text,Apple iPad Air 10.9 2022 M1 WiFi 64GB - Cũ Xước Cấn,https://cellphones.com.vn/ipad-air-10-9-wifi-64gb-2022-cu-xuoc-can.html,Chưa có mô tả sạch.
+157,INFO,DESCRIPTION_EMPTY,description_text,iPhone 13 Pro Max 128GB - Cũ đẹp,https://cellphones.com.vn/iphone-13-pro-max-128gb-cu-dep.html,Chưa có mô tả sạch.
+158,INFO,DESCRIPTION_EMPTY,description_text,Laptop MSI Gaming GF63 Thin 12UC-803VN - Cũ Trầy Xước,https://cellphones.com.vn/laptop-msi-gaming-gf63-thin-12uc-803vn-cu-tray-xuoc.html,Chưa có mô tả sạch.
+158,REVIEW,LAPTOP_STORAGE_UNPARSED,storage_gb,Laptop MSI Gaming GF63 Thin 12UC-803VN - Cũ Trầy Xước,https://cellphones.com.vn/laptop-msi-gaming-gf63-thin-12uc-803vn-cu-tray-xuoc.html,"{""Ổ cứng"": ""512 GB SSD NVMe PCIe Gen 4.0 Hỗ trợ khe cắm HDD SATA 2.5 inch mở rộng""}"
+159,INFO,DESCRIPTION_EMPTY,description_text,iPad Air 13 inch M3 5G 256GB 2025 - Cũ trầy xước,https://cellphones.com.vn/ipad-air-m3-13-inch-256gb-5g-cu-tray-xuoc.html,Chưa có mô tả sạch.
+160,INFO,DESCRIPTION_EMPTY,description_text,iPhone 15 Pro Max 1TB - Cũ Xước Cấn,https://cellphones.com.vn/iphone-15-pro-max-1tb-cu-xuoc-can.html,Chưa có mô tả sạch.
+161,INFO,DESCRIPTION_EMPTY,description_text,Laptop MSI Prestige 14 AI Studio C1UDXG-058VN - Cũ Trầy Xước,https://cellphones.com.vn/laptop-msi-prestige-14-ai-studio-c1udxg-058vn-cu-tray-xuoc.html,Chưa có mô tả sạch.
+162,INFO,DESCRIPTION_EMPTY,description_text,iPad Air 13 inch M3 Wifi 256GB 2025 - Cũ Đẹp,https://cellphones.com.vn/ipad-air-m3-13-inch-256gb-cu-dep.html,Chưa có mô tả sạch.
+163,INFO,DESCRIPTION_EMPTY,description_text,iPhone 15 Pro Max 1TB - Cũ Trầy Xước,https://cellphones.com.vn/iphone-15-pro-max-1tb-cu-tray-xuoc.html,Chưa có mô tả sạch.
+164,INFO,DESCRIPTION_EMPTY,description_text,Laptop MSI Modern 15 F1MG-1225VN - Cũ Đẹp,https://cellphones.com.vn/laptop-msi-modern-15-f1mg-1225vn-cu-dep.html,Chưa có mô tả sạch.
+165,INFO,DESCRIPTION_EMPTY,description_text,iPad Air 5 10.9 (2022) M1 Wifi 64GB - Cũ đẹp,https://cellphones.com.vn/ipad-air-5-5g-cu-dep.html,Chưa có mô tả sạch.
+166,INFO,DESCRIPTION_EMPTY,description_text,Laptop MSI Katana 15 B13VFK-676VN - Cũ Đẹp,https://cellphones.com.vn/laptop-msi-katana-15-b13vfk-676vn-cu-dep.html,Chưa có mô tả sạch.
+167,INFO,DESCRIPTION_EMPTY,description_text,iPad Air 6 M2 11 inch Wifi 128GB - Cũ Đẹp,https://cellphones.com.vn/ipad-air-6-m2-11-inch-ch-cu-dep.html,Chưa có mô tả sạch.
+168,INFO,DESCRIPTION_EMPTY,description_text,Laptop MSI Modern 14 B11MOU-1034VN - Cũ Xước Cấn,https://cellphones.com.vn/laptop-msi-modern-14-b11mou-1034vn-cu-xuoc-can.html,Chưa có mô tả sạch.
+169,INFO,DESCRIPTION_EMPTY,description_text,iPad Pro 12.9 inch 2022 M2 Wifi + 5G 256GB - Cũ Xước Cấn,https://cellphones.com.vn/ipad-pro-2022-12-9-inch-m2-5g-256gb-cu-xuoc-can.html,Chưa có mô tả sạch.
+170,INFO,DESCRIPTION_EMPTY,description_text,Laptop MSI Katana 15 B13VFK-676VN - Cũ Trầy Xước,https://cellphones.com.vn/laptop-msi-katana-15-b13vfk-676vn-cu-tray-xuoc.html,Chưa có mô tả sạch.
+171,INFO,DESCRIPTION_EMPTY,description_text,iPad Pro 12.9 inch 2022 M2 Wifi 256GB - Cũ Đẹp,https://cellphones.com.vn/ipad-pro-2022-12-9-inch-m2-256gb-cu-dep.html,Chưa có mô tả sạch.
+172,INFO,DESCRIPTION_EMPTY,description_text,Laptop MSI Gaming GF63 12UC-887VN - Cũ Trầy Xước,https://cellphones.com.vn/laptop-msi-gaming-gf63-12uc-887vn-cu-tray-xuoc.html,Chưa có mô tả sạch.
+173,INFO,DESCRIPTION_EMPTY,description_text,iPad Pro 11 inch 2022 M2 Wifi 128GB - Cũ Xước Cấn,https://cellphones.com.vn/ipad-pro-2022-11-inch-m2-128gb-cu-xuoc-can.html,Chưa có mô tả sạch.
+174,INFO,DESCRIPTION_EMPTY,description_text,Laptop MSI Modern 14 F13MG-240VNCP - Cũ Trầy Xước,https://cellphones.com.vn/laptop-msi-modern-14-f13mg-240vncp-cu-tray-xuoc.html,Chưa có mô tả sạch.
+175,INFO,DESCRIPTION_EMPTY,description_text,iPad Pro M4 11 inch Wifi 256GB - Cũ Xước Cấn,https://cellphones.com.vn/ipad-pro-m4-11-inch-2024-cu-xuoc-can.html,Chưa có mô tả sạch.
+176,INFO,DESCRIPTION_EMPTY,description_text,iPhone 12 Pro Max 128GB - Cũ Đẹp,https://cellphones.com.vn/iphone-12-pro-max-cu-dep.html,Chưa có mô tả sạch.
+177,INFO,DESCRIPTION_EMPTY,description_text,Laptop Surface Pro 9 - Cũ Xước Cấn,https://cellphones.com.vn/laptop-surface-pro-9-8gb-512gb-cu-xuoc-can.html,Chưa có mô tả sạch.
+178,INFO,DESCRIPTION_EMPTY,description_text,iPad Pro M4 13 inch Wifi 256GB - Cũ Đẹp,https://cellphones.com.vn/ipad-pro-m4-13-inch-256gb-cu-dep.html,Chưa có mô tả sạch.
+179,INFO,DESCRIPTION_EMPTY,description_text,iPhone 15 Pro 128GB - Cũ Đẹp,https://cellphones.com.vn/iphone-15-pro-128gb-cu-dep.html,Chưa có mô tả sạch.
+180,INFO,DESCRIPTION_EMPTY,description_text,iPad Pro 12.9 inch 2022 M2 Wifi + 5G 256GB - Cũ Đẹp,https://cellphones.com.vn/ipad-pro-2022-12-9-inch-m2-5g-256gb-cu-dep.html,Chưa có mô tả sạch.
+181,INFO,DESCRIPTION_EMPTY,description_text,iPhone 13 128GB - Cũ trầy xước,https://cellphones.com.vn/iphone-13-cu-tray-xuoc.html,Chưa có mô tả sạch.
+182,INFO,DESCRIPTION_EMPTY,description_text,Surface Pro 8 Core i5 / 8GB / 256GB - Cũ Đẹp,https://cellphones.com.vn/surface-laptop-pro-8-core-i5-ram-8gb-ssd-256gb-cu-dep.html,Chưa có mô tả sạch.
+183,INFO,DESCRIPTION_EMPTY,description_text,iPad Pro M4 13 inch Wifi 256GB - Cũ Xước Cấn,https://cellphones.com.vn/ipad-pro-m4-13-inch-256gb-cu-xuoc-can.html,Chưa có mô tả sạch.
+184,INFO,DESCRIPTION_EMPTY,description_text,iPhone 17 Pro Max 512GB - Cũ Đẹp,https://cellphones.com.vn/iphone-17-pro-max-512gb-cu-dep.html,Chưa có mô tả sạch.
+185,INFO,DESCRIPTION_EMPTY,description_text,Surface Laptop 3 Core i5 / 8GB / 128 GB / 13.5 inches - Cũ Trầy Xước,https://cellphones.com.vn/surface-laptop-3-core-i5-ram-8gb-ssd-128gb-13-5inch-cu-tray-xuoc.html,Chưa có mô tả sạch.
+186,INFO,DESCRIPTION_EMPTY,description_text,iPad Pro chip M5 13 inch Wifi 256GB - Cũ đẹp,https://cellphones.com.vn/ipad-pro-m5-13-inch-256gb-cu-dep.html,Chưa có mô tả sạch.
+187,INFO,DESCRIPTION_EMPTY,description_text,iPhone 12 Pro Max 128GB - Cũ Xước Cấn,https://cellphones.com.vn/iphone-12-pro-max-cu-xuoc-can.html,Chưa có mô tả sạch.
+188,INFO,DESCRIPTION_EMPTY,description_text,Surface Laptop 3 Core i5 / 8GB / 256 GB / 13.5 inches - Cũ Trầy Xước,https://cellphones.com.vn/surface-laptop-3-core-i5-ram-8gb-ssd-256gb-13-5inch-cu-tray-xuoc.html,Chưa có mô tả sạch.
+189,INFO,DESCRIPTION_EMPTY,description_text,iPad Pro M4 11 inch Wifi 512GB - Cũ Đẹp,https://cellphones.com.vn/ipad-pro-m4-11-inch-512gb-ch-cu-dep.html,Chưa có mô tả sạch.
+190,INFO,DESCRIPTION_EMPTY,description_text,Surface Pro 7 Core i5 / 8GB / 256GB Chính Hãng Cũ trầy xước,https://cellphones.com.vn/surface-laptop-pro-7-core-i5-ram-8gb-ssd-256gb-12-3inch-cu-tray-xuoc.html,Chưa có mô tả sạch.
+191,INFO,DESCRIPTION_EMPTY,description_text,iPad Pro M4 13 inch Wifi 512GB - Cũ trầy xước,https://cellphones.com.vn/ipad-pro-m4-13-inch-512gb-cu-tray-xuoc.html,Chưa có mô tả sạch.
+192,INFO,DESCRIPTION_EMPTY,description_text,iPhone 15 Pro 128GB - Cũ Xước Cấn,https://cellphones.com.vn/iphone-15-pro-128gb-cu-xuoc-can.html,Chưa có mô tả sạch.
+193,INFO,DESCRIPTION_EMPTY,description_text,Laptop Lenovo Ideapad Gaming 3 15ARH05 82EY00KYVN - Cũ Trầy Xước,https://cellphones.com.vn/laptop-lenovo-ideapad-gaming-3-15arh05-82ey00kyvn-cu-tray-xuoc.html,Chưa có mô tả sạch.
+194,INFO,DESCRIPTION_EMPTY,description_text,iPad mini 6 4G 64GB - Cũ Trầy Xước,https://cellphones.com.vn/ipad-mini-6-4g-cu-tray-xuoc.html,Chưa có mô tả sạch.
+195,INFO,DESCRIPTION_EMPTY,description_text,iPhone 15 Pro 128GB - Cũ Trầy Xước,https://cellphones.com.vn/iphone-15-pro-128gb-cu-tray-xuoc.html,Chưa có mô tả sạch.
+196,INFO,DESCRIPTION_EMPTY,description_text,Laptop Lenovo LOQ 15IRX10 83JE00PEVN - Cũ Trầy Xước,https://cellphones.com.vn/laptop-lenovo-loq-15irx10-83je00pevn-cu-tray-xuoc.html,Chưa có mô tả sạch.
+196,REVIEW,LAPTOP_STORAGE_UNPARSED,storage_gb,Laptop Lenovo LOQ 15IRX10 83JE00PEVN - Cũ Trầy Xước,https://cellphones.com.vn/laptop-lenovo-loq-15irx10-83je00pevn-cu-tray-xuoc.html,"{""Ổ cứng"": ""512GB SSD M.2 2242 PCIe 4.0x4 NVMe (Hỗ trợ tối đa 2 ổ M.2 2242 SSD, mỗi ổ tối đa 1TB)""}"
+197,INFO,DESCRIPTION_EMPTY,description_text,iPad mini 7 2024 5G 128GB - Cũ Đẹp,https://cellphones.com.vn/ipad-mini-7-5g-cu-dep.html,Chưa có mô tả sạch.
+198,INFO,DESCRIPTION_EMPTY,description_text,Laptop Lenovo Yoga Book 9 13IMU9 83FF001SVN - Cũ Đẹp,https://cellphones.com.vn/laptop-lenovo-yoga-book-9-13imu9-83ff001svn-cu-dep.html,Chưa có mô tả sạch.
+199,INFO,DESCRIPTION_EMPTY,description_text,iPad mini 7 2024 Wifi 128GB - Cũ Trầy Xước,https://cellphones.com.vn/ipad-mini-7-128gb-cu-tray-xuoc.html,Chưa có mô tả sạch.
+200,INFO,DESCRIPTION_EMPTY,description_text,Laptop Lenovo Ideapad Slim 3 15AMN8 82XQ00J0VN - Cũ Đẹp,https://cellphones.com.vn/laptop-lenovo-ideapad-slim-3-15amn8-82xq00jovn-cu-dep.html,Chưa có mô tả sạch.
+201,INFO,DESCRIPTION_EMPTY,description_text,iPad mini 7 2024 5G 128GB - Cũ trầy xước,https://cellphones.com.vn/ipad-mini-7-5g-cu-tray-xuoc.html,Chưa có mô tả sạch.
+202,INFO,DESCRIPTION_EMPTY,description_text,Laptop Lenovo LOQ 15IAX9 83GS001RVN - Cũ Trầy Xước,https://cellphones.com.vn/laptop-lenovo-loq-15iax9-83gs001rvn-16gb-cu-tray-xuoc.html,Chưa có mô tả sạch.
+202,REVIEW,LAPTOP_STORAGE_UNPARSED,storage_gb,Laptop Lenovo LOQ 15IAX9 83GS001RVN - Cũ Trầy Xước,https://cellphones.com.vn/laptop-lenovo-loq-15iax9-83gs001rvn-16gb-cu-tray-xuoc.html,"{""Ổ cứng"": ""512 GB SSD M.2 2242 PCIe 4.0x4 NVMe (1 khe SSD M.2 trống nâng cấp tối đa đến 1TB)""}"
+203,INFO,DESCRIPTION_EMPTY,description_text,Apple iPad mini 6 WiFi 64GB - Cũ Đẹp,https://cellphones.com.vn/ipad-mini-6-cu-dep.html,Chưa có mô tả sạch.
+204,INFO,DESCRIPTION_EMPTY,description_text,iPhone 13 128GB - Cũ Xước Cấn,https://cellphones.com.vn/iphone-13-cu-xuoc-can.html,Chưa có mô tả sạch.
+205,INFO,DESCRIPTION_EMPTY,description_text,Laptop Lenovo Ideapad 3 15IAU7 82RK005LVN - Cũ Trầy Xước,https://cellphones.com.vn/laptop-lenovo-ideapad-3-15iau7-82rk005lvn-cu-tray-xuoc.html,Chưa có mô tả sạch.
+205,REVIEW,LAPTOP_STORAGE_UNPARSED,storage_gb,Laptop Lenovo Ideapad 3 15IAU7 82RK005LVN - Cũ Trầy Xước,https://cellphones.com.vn/laptop-lenovo-ideapad-3-15iau7-82rk005lvn-cu-tray-xuoc.html,"{""Ổ cứng"": ""256GB SSD NVMe PCIe (Có thể tháo ra, lắp thanh khác tối đa 1 TB)""}"
+206,INFO,DESCRIPTION_EMPTY,description_text,Apple iPad mini 6 WiFi 64GB - Cũ Xước Cấn,https://cellphones.com.vn/ipad-mini-6-cu-xuoc-can.html,Chưa có mô tả sạch.
+207,INFO,DESCRIPTION_EMPTY,description_text,iPhone 13 128GB - Cũ Đẹp,https://cellphones.com.vn/iphone-13-cu-dep.html,Chưa có mô tả sạch.
+208,INFO,DESCRIPTION_EMPTY,description_text,Laptop Lenovo Yoga Slim 7 14AKP10 83JY006PVN - Cũ Xước Cấn,https://cellphones.com.vn/laptop-lenovo-yoga-slim-7-14akp10-83jy006pvn-ryzen-ai-cu-xuoc-can.html,Chưa có mô tả sạch.
+208,REVIEW,LAPTOP_STORAGE_UNPARSED,storage_gb,Laptop Lenovo Yoga Slim 7 14AKP10 83JY006PVN - Cũ Xước Cấn,https://cellphones.com.vn/laptop-lenovo-yoga-slim-7-14akp10-83jy006pvn-ryzen-ai-cu-xuoc-can.html,"{""Ổ cứng"": ""1TB SSD M.2 2242 PCIe 4.0x4 NVMe (Một ổ đĩa, tối đa 1TB M.2 2242 SSD)""}"
+209,INFO,DESCRIPTION_EMPTY,description_text,Apple iPad mini 6 WiFi 256GB - Cũ Trầy Xước,https://cellphones.com.vn/ipad-mini-6-256gb-cu-tray-xuoc.html,Chưa có mô tả sạch.
+210,INFO,DESCRIPTION_EMPTY,description_text,Laptop Lenovo V15 G5 IRL 83HF00BYVN - Cũ Đẹp,https://cellphones.com.vn/laptop-lenovo-v15-g5-irl-83hf00byvn-cu-dep.html,Chưa có mô tả sạch.
+210,REVIEW,LAPTOP_STORAGE_UNPARSED,storage_gb,Laptop Lenovo V15 G5 IRL 83HF00BYVN - Cũ Đẹp,https://cellphones.com.vn/laptop-lenovo-v15-g5-irl-83hf00byvn-cu-dep.html,"{""Ổ cứng"": ""512GB SSD M.2 2242 PCIe 4.0x4 NVMe (Một ổ đĩa, tối đa 1TB M.2 2242 SSD)""}"
+211,INFO,DESCRIPTION_EMPTY,description_text,Apple iPad mini 6 WiFi 256GB - Cũ Đẹp,https://cellphones.com.vn/ipad-mini-6-256gb-cu-dep.html,Chưa có mô tả sạch.
+212,INFO,DESCRIPTION_EMPTY,description_text,Laptop Lenovo IdeaPad Slim 3 14IWC11 83RQ002PVN - Cũ Đẹp,https://cellphones.com.vn/laptop-lenovo-ideapad-slim-3-14iwc11-83rq002pvn-cu-dep.html,Chưa có mô tả sạch.
+212,REVIEW,LAPTOP_STORAGE_UNPARSED,storage_gb,Laptop Lenovo IdeaPad Slim 3 14IWC11 83RQ002PVN - Cũ Đẹp,https://cellphones.com.vn/laptop-lenovo-ideapad-slim-3-14iwc11-83rq002pvn-cu-dep.html,"{""Ổ cứng"": ""512GB SSD M.2 2242 PCIe 4.0x4 NVMe (Một ổ đĩa, SSD M.2 2242 dung lượng lên đến 1TB)""}"
+213,INFO,DESCRIPTION_EMPTY,description_text,Apple iPad mini 6 WiFi 64GB - Cũ Trầy Xước,https://cellphones.com.vn/ipad-mini-6-cu-tray-xuoc.html,Chưa có mô tả sạch.
+214,INFO,DESCRIPTION_EMPTY,description_text,iPhone 17 Pro Max 512GB - Cũ Xước Cấn,https://cellphones.com.vn/iphone-17-pro-max-512gb-cu-xuoc-can.html,Chưa có mô tả sạch.
+215,INFO,DESCRIPTION_EMPTY,description_text,Laptop Lenovo IdeaPad Slim 5 14Q8X9 83HL005AVN - Cũ Xước Cấn,https://cellphones.com.vn/laptop-lenovo-ideapad-slim-5-14q8x9-83hl005avn-cu-xuoc-can.html,Chưa có mô tả sạch.
+215,REVIEW,LAPTOP_STORAGE_UNPARSED,storage_gb,Laptop Lenovo IdeaPad Slim 5 14Q8X9 83HL005AVN - Cũ Xước Cấn,https://cellphones.com.vn/laptop-lenovo-ideapad-slim-5-14q8x9-83hl005avn-cu-xuoc-can.html,"{""Ổ cứng"": ""512GB SSD M.2 2242 PCIe 4.0x4 NVMe (Một ổ đĩa, tối đa 1TB M.2 2242 SSD)""}"
+216,INFO,DESCRIPTION_EMPTY,description_text,iPad mini 7 2024 5G 256GB - Cũ Đẹp,https://cellphones.com.vn/ipad-mini-7-5g-256gb-cu-dep.html,Chưa có mô tả sạch.
+217,INFO,DESCRIPTION_EMPTY,description_text,iPhone 17 Pro Max 512GB - Cũ Trầy Xước,https://cellphones.com.vn/iphone-17-pro-max-512gb-cu-tray-xuoc.html,Chưa có mô tả sạch.
+218,INFO,DESCRIPTION_EMPTY,description_text,Laptop Lenovo V14 G5 IRL 83HD0033VN - Cũ Trầy Xước,https://cellphones.com.vn/laptop-lenovo-v14-g5-irl-83hd0033vn-cu-tray-xuoc.html,Chưa có mô tả sạch.
+218,REVIEW,LAPTOP_STORAGE_UNPARSED,storage_gb,Laptop Lenovo V14 G5 IRL 83HD0033VN - Cũ Trầy Xước,https://cellphones.com.vn/laptop-lenovo-v14-g5-irl-83hd0033vn-cu-tray-xuoc.html,"{""Ổ cứng"": ""512GB SSD M.2 2242 PCIe 4.0x4 NVMe (Một ổ đĩa, SSD M.2 2242 dung lượng lên đến 1TB)""}"
+219,INFO,DESCRIPTION_EMPTY,description_text,iPad mini 7 2024 5G 128GB - Cũ xước cấn,https://cellphones.com.vn/ipad-mini-7-5g-cu-xuoc-can.html,Chưa có mô tả sạch.
+220,INFO,DESCRIPTION_EMPTY,description_text,iPad mini 5 WiFi 64GB - Cũ xước cấn,https://cellphones.com.vn/apple-ipad-mini-5-wifi-64-gb-cu-xuoc-can.html,Chưa có mô tả sạch.
+221,INFO,DESCRIPTION_EMPTY,description_text,Laptop LG Gram 2023 14Z90RS-G.AH54A5 - Cũ Đẹp,https://cellphones.com.vn/laptop-lg-gram-2023-14z90rs-g-ah54a5-cu-dep.html,Chưa có mô tả sạch.
+222,INFO,DESCRIPTION_EMPTY,description_text,Laptop LG Gram 2022 14Z90Q-G.AJ32A5 - Cũ Trầy Xước,https://cellphones.com.vn/laptop-lg-gram-2022-14z90q-g-aj32a5-cu-tray-xuoc.html,Chưa có mô tả sạch.
+223,INFO,DESCRIPTION_EMPTY,description_text,iPad 10.9 inch 2022 Wifi 64GB - Cũ Xước Cấn,https://cellphones.com.vn/ipad-10-9-inch-2022-64gb-cu-xuoc-can.html,Chưa có mô tả sạch.
+224,INFO,DESCRIPTION_EMPTY,description_text,Laptop LG Gram 2021 14ZD90P-G.AX56A5 - Cũ Xước Cấn,https://cellphones.com.vn/laptop-lg-gram-2021-i5-free-os-cu-xuoc-can.html,Chưa có mô tả sạch.
+225,INFO,DESCRIPTION_EMPTY,description_text,iPad 10.9 inch 2022 Wifi + 5G 256GB - Cũ Đẹp,https://cellphones.com.vn/ipad-10-9-inch-2022-wifi-5g-256gb-cu-dep.html,Chưa có mô tả sạch.
+226,INFO,DESCRIPTION_EMPTY,description_text,Samsung Galaxy S25 Ultra 5G 12GB 256GB - Cũ Đẹp,https://cellphones.com.vn/dien-thoai-samsung-galaxy-s25-ultra-5g-cu-dep.html,Chưa có mô tả sạch.
+227,INFO,DESCRIPTION_EMPTY,description_text,Laptop LG Gram 2023 14ZD90R-G.AX51A5 - Cũ Xước Cấn,https://cellphones.com.vn/laptop-lg-gram-2023-14zd90r-g-ax51a5-cu-xuoc-can.html,Chưa có mô tả sạch.
+228,INFO,DESCRIPTION_EMPTY,description_text,iPad A16 5G 128GB 2025 - Cũ Đẹp,https://cellphones.com.vn/ipad-a16-11-inch-5g-128gb-2025-cu-dep.html,Chưa có mô tả sạch.
+229,INFO,DESCRIPTION_EMPTY,description_text,Samsung Galaxy Z Fold7 5G 12GB 256GB (F966) - Cũ Trầy Xước,https://cellphones.com.vn/dien-thoai-samsung-galaxy-z-fold-7-5g-12gb-256gb-cu-tray-xuoc.html,Chưa có mô tả sạch.
+230,INFO,DESCRIPTION_EMPTY,description_text,Laptop LG Gram 2023 14Z90RS-G.AH54A5 - Cũ Trầy Xước,https://cellphones.com.vn/laptop-lg-gram-2023-14z90rs-g-ah54a5-cu-tray-xuoc.html,Chưa có mô tả sạch.
+231,INFO,DESCRIPTION_EMPTY,description_text,iPad 10.2 2021 WiFi 64GB - Cũ Trầy Xước,https://cellphones.com.vn/ipad-10-2-inch-2021-cu-tray-xuoc.html,Chưa có mô tả sạch.
+232,INFO,DESCRIPTION_EMPTY,description_text,Samsung Galaxy S24 Ultra 12GB 256GB - Cũ Xước Cấn,https://cellphones.com.vn/samsung-galaxy-s24-ultra-12gb-256gb-cu-xuoc-can.html,Chưa có mô tả sạch.
+233,INFO,DESCRIPTION_EMPTY,description_text,Laptop LG Gram Book 15U50T-G.AV56A5 - Cũ Đẹp,https://cellphones.com.vn/laptop-lg-gram-book-15u50t-g-av56a5-cu-dep.html,Chưa có mô tả sạch.
+234,INFO,DESCRIPTION_EMPTY,description_text,iPad 10.9 inch 2022 Wifi 256GB - Cũ Trầy Xước,https://cellphones.com.vn/ipad-10-9-inch-2022-256gb-cu-tray-xuoc.html,Chưa có mô tả sạch.
+235,INFO,DESCRIPTION_EMPTY,description_text,Samsung Galaxy Z Flip7 5G 12GB 256GB - Cũ Trầy Xước,https://cellphones.com.vn/dien-thoai-samsung-galaxy-z-flip-7-5g-12gb-256gb-cu-tray-xuoc.html,Chưa có mô tả sạch.
+236,INFO,DESCRIPTION_EMPTY,description_text,Samsung Galaxy Z Fold7 5G 12GB 256GB (F966) - Cũ Đẹp,https://cellphones.com.vn/dien-thoai-samsung-galaxy-z-fold-7-5g-12gb-256gb-cu-dep.html,Chưa có mô tả sạch.
+237,INFO,DESCRIPTION_EMPTY,description_text,Samsung Galaxy S26 Ultra 5G 12GB 512GB - Cũ đẹp,https://cellphones.com.vn/dien-thoai-samsung-galaxy-s26-ultra-12gb-512gb-cu-dep.html,Chưa có mô tả sạch.
+238,INFO,DESCRIPTION_EMPTY,description_text,Samsung Galaxy Z Fold7 5G 12GB 512GB (F966) - Cũ xước cấn,https://cellphones.com.vn/dien-thoai-samsung-galaxy-z-fold-7-5g-12gb-512gb-cu-xuoc-can.html,Chưa có mô tả sạch.
+239,INFO,DESCRIPTION_EMPTY,description_text,Samsung Galaxy Z Fold7 5G 12GB 256GB (F966) - Cũ Xước Cấn,https://cellphones.com.vn/dien-thoai-samsung-galaxy-z-fold-7-5g-12gb-256gb-cu-xuoc-can.html,Chưa có mô tả sạch.
+240,INFO,DESCRIPTION_EMPTY,description_text,Samsung Galaxy Z Fold7 12GB 512GB - Cũ xước cấn,https://cellphones.com.vn/dien-thoai-samsung-galaxy-z-fold-7-12gb-512gb-cu-xuoc-can.html,Chưa có mô tả sạch.
+241,INFO,DESCRIPTION_EMPTY,description_text,Samsung Galaxy Z Fold7 5G 12GB 512GB (F966) - Cũ Trầy Xước,https://cellphones.com.vn/dien-thoai-samsung-galaxy-z-fold-7-12gb-512gb-cu-tray-xuoc.html,Chưa có mô tả sạch.
+242,INFO,DESCRIPTION_EMPTY,description_text,Samsung Galaxy S26 Ultra 5G 12GB 256GB - Cũ trầy xước,https://cellphones.com.vn/dien-thoai-samsung-galaxy-s26-ultra-5g-12gb-256gb-cu-tray-xuoc.html,Chưa có mô tả sạch.
+243,INFO,DESCRIPTION_EMPTY,description_text,Samsung Galaxy Z Fold6 12GB 512GB - Cũ Xước Cấn,https://cellphones.com.vn/samsung-galaxy-z-fold-6-512gb-cu-xuoc-can.html,Chưa có mô tả sạch.
+244,INFO,DESCRIPTION_EMPTY,description_text,Samsung Galaxy S26 Ultra 5G 12GB 256GB - Cũ xước cấn,https://cellphones.com.vn/dien-thoai-samsung-galaxy-s26-ultra-5g-12gb-256gb-cu-xuoc-can.html,Chưa có mô tả sạch.
+245,INFO,DESCRIPTION_EMPTY,description_text,Samsung Galaxy S25 Ultra 5G 12GB 256GB - Cũ Trầy Xước,https://cellphones.com.vn/dien-thoai-samsung-galaxy-s25-ultra-5g-cu-tray-xuoc.html,Chưa có mô tả sạch.
+246,INFO,DESCRIPTION_EMPTY,description_text,Samsung Galaxy Z Fold6 12GB 512GB - Cũ Trầy Xước,https://cellphones.com.vn/samsung-galaxy-z-fold-6-512gb-cu-tray-xuoc.html,Chưa có mô tả sạch.
+247,INFO,DESCRIPTION_EMPTY,description_text,Samsung Galaxy Z Fold6 12GB 512GB - Cũ Đẹp,https://cellphones.com.vn/samsung-galaxy-z-fold-6-512gb-cu-dep.html,Chưa có mô tả sạch.
+248,INFO,DESCRIPTION_EMPTY,description_text,Xiaomi POCO F8 Pro 5G 12GB 256GB - Cũ trầy xước,https://cellphones.com.vn/dien-thoai-poco-f8-pro-5g-cu-tray-xuoc.html,Chưa có mô tả sạch.
+249,INFO,DESCRIPTION_EMPTY,description_text,Xiaomi 15T 5G 12GB 512GB - Cũ Đẹp,https://cellphones.com.vn/dien-thoai-xiaomi-15t-5g-cu-dep.html,Chưa có mô tả sạch.
+250,INFO,DESCRIPTION_EMPTY,description_text,Xiaomi 15 Ultra 5G 16GB 512GB - Cũ Đẹp,https://cellphones.com.vn/dien-thoai-xiaomi-15-ultra-cu-dep.html,Chưa có mô tả sạch.
+251,INFO,DESCRIPTION_EMPTY,description_text,Xiaomi 15T Pro 5G 12GB 512GB - Cũ trầy xước,https://cellphones.com.vn/dien-thoai-xiaomi-15t-pro-5g-cu-tray-xuoc.html,Chưa có mô tả sạch.
+252,INFO,DESCRIPTION_EMPTY,description_text,Xiaomi 15 5G 12GB 256GB - Cũ Đẹp,https://cellphones.com.vn/dien-thoai-xiaomi-15-256gb-cu-dep.html,Chưa có mô tả sạch.
+253,INFO,DESCRIPTION_EMPTY,description_text,Xiaomi 17T Pro 5G 12GB 256GB - Cũ đẹp,https://cellphones.com.vn/dien-thoai-xiaomi-17t-pro-5g-12gb-256gb-cu-dep.html,Chưa có mô tả sạch.
+254,INFO,DESCRIPTION_EMPTY,description_text,Xiaomi 15 5G 12GB 256GB - Cũ Trầy Xước,https://cellphones.com.vn/dien-thoai-xiaomi-15-256gb-cu-tray-xuoc.html,Chưa có mô tả sạch.
+255,INFO,DESCRIPTION_EMPTY,description_text,Xiaomi Redmi Note 11 4G 128GB - Cũ đẹp,https://cellphones.com.vn/xiaomi-redmi-note-11-4g-128gb-cu-dep.html,Chưa có mô tả sạch.
+256,INFO,DESCRIPTION_EMPTY,description_text,Xiaomi 14T Pro 12GB 512GB - Cũ Đẹp,https://cellphones.com.vn/xiaomi-14t-pro-12gb-512gb-cu-dep.html,Chưa có mô tả sạch.
+257,INFO,DESCRIPTION_EMPTY,description_text,Xiaomi 15T Pro 5G 12GB 512GB - Cũ đẹp,https://cellphones.com.vn/dien-thoai-xiaomi-15t-pro-5g-cu-dep.html,Chưa có mô tả sạch.
+258,INFO,DESCRIPTION_EMPTY,description_text,OPPO FIND N5 Fold 16GB 512GB - Cũ Trầy Xước,https://cellphones.com.vn/dien-thoai-oppo-find-n5-fold-16gb-512gb-cu-tray-xuoc.html,Chưa có mô tả sạch.
+259,INFO,DESCRIPTION_EMPTY,description_text,OPPO FIND N5 Fold 16GB 512GB - Cũ Xước Cấn,https://cellphones.com.vn/dien-thoai-oppo-find-n5-fold-16gb-512gb-cu-xuoc-can.html,Chưa có mô tả sạch.
+260,INFO,DESCRIPTION_EMPTY,description_text,OPPO FIND N5 Fold 16GB 512GB - Cũ Đẹp,https://cellphones.com.vn/dien-thoai-oppo-find-n5-fold-16gb-512gb-cu-dep.html,Chưa có mô tả sạch.
+261,INFO,DESCRIPTION_EMPTY,description_text,OPPO Find N6 16GB 512GB - Cũ đẹp,https://cellphones.com.vn/dien-thoai-oppo-find-n6-16gb-512gb-cu-dep.html,Chưa có mô tả sạch.
+262,INFO,DESCRIPTION_EMPTY,description_text,OPPO A5i Pro 8GB 128GB - Cũ trầy xước,https://cellphones.com.vn/dien-thoai-oppo-a5i-pro-cu-tray-xuoc.html,Chưa có mô tả sạch.
+263,INFO,DESCRIPTION_EMPTY,description_text,OPPO Find X8 16GB 512GB - Cũ Đẹp,https://cellphones.com.vn/dien-thoai-oppo-find-x8-16gb-512gb-cu-dep.html,Chưa có mô tả sạch.
+264,INFO,DESCRIPTION_EMPTY,description_text,OPPO Find X9 12GB 256GB - Cũ xước cấn,https://cellphones.com.vn/dien-thoai-oppo-find-x9-cu-xuoc-can.html,Chưa có mô tả sạch.
+265,INFO,DESCRIPTION_EMPTY,description_text,OPPO Reno14 5G 12GB 256GB - Cũ trầy xước,https://cellphones.com.vn/dien-thoai-oppo-reno14-cu-tray-xuoc.html,Chưa có mô tả sạch.
+266,INFO,DESCRIPTION_EMPTY,description_text,OPPO Reno15 F 5G 8GB 256GB - Cũ đẹp,https://cellphones.com.vn/dien-thoai-oppo-reno15-f-cu-dep.html,Chưa có mô tả sạch.
+267,INFO,DESCRIPTION_EMPTY,description_text,OPPO Find X9 Ultra 12GB 512GB - Cũ đẹp,https://cellphones.com.vn/dien-thoai-oppo-find-x9-ultra-cu-dep.html,Chưa có mô tả sạch.
+268,INFO,DESCRIPTION_EMPTY,description_text,OPPO Find N3 Flip 12GB 256GB - Cũ Đẹp,https://cellphones.com.vn/oppo-find-n3-flip-12gb-256gb-cu-dep.html,Chưa có mô tả sạch.
+269,INFO,DESCRIPTION_EMPTY,description_text,OPPO Find X9s 12GB 256GB - Cũ trầy xước,https://cellphones.com.vn/dien-thoai-oppo-find-x9s-cu-tray-xuoc.html,Chưa có mô tả sạch.
+270,INFO,DESCRIPTION_EMPTY,description_text,vivo X300 Ultra 16GB 512GB - Cũ đẹp,https://cellphones.com.vn/dien-thoai-vivo-x300-ultra-16gb-512gb-cu-dep.html,Chưa có mô tả sạch.
+271,INFO,DESCRIPTION_EMPTY,description_text,Vivo Y03 4GB 128GB - Cũ Trầy Xước,https://cellphones.com.vn/dien-thoai-vivo-y03-4gb-128gb-cu-tray-xuoc.html,Chưa có mô tả sạch.
+272,INFO,DESCRIPTION_EMPTY,description_text,vivo X100 Pro 16GB 512GB - Cũ Đẹp,https://cellphones.com.vn/dien-thoai-vivo-x100-pro-16gb-512gb-cu-dep.html,Chưa có mô tả sạch.
+273,INFO,DESCRIPTION_EMPTY,description_text,vivo V40 Lite 8GB 256GB - Cũ Trầy Xước,https://cellphones.com.vn/dien-thoai-vivo-v40-lite-cu-tray-xuoc.html,Chưa có mô tả sạch.
+274,INFO,DESCRIPTION_EMPTY,description_text,vivo iQOO Z9x - Cũ Đẹp,https://cellphones.com.vn/dien-thoai-vivo-qioo-z9x-cu-dep.html,Chưa có mô tả sạch.
+275,INFO,DESCRIPTION_EMPTY,description_text,vivo Y28 8GB 128GB - Cũ Trầy Xước,https://cellphones.com.vn/dien-thoai-vivo-y28-cu-tray-xuoc.html,Chưa có mô tả sạch.
+276,INFO,DESCRIPTION_EMPTY,description_text,vivo V40 5G 12GB 256GB - Cũ Trầy Xước,https://cellphones.com.vn/vivo-v40-5g-12gb-256gb-cu-tray-xuoc.html,Chưa có mô tả sạch.
+277,INFO,DESCRIPTION_EMPTY,description_text,vivo V70 FE 5G 8GB 256GB - Cũ đẹp,https://cellphones.com.vn/dien-thoai-vivo-v70-fe-5g-8gb-256gb-cu-dep.html,Chưa có mô tả sạch.
+278,INFO,DESCRIPTION_EMPTY,description_text,Vivo Pad 3 8GB 128GB - Cũ Đẹp,https://cellphones.com.vn/vico-pad-3-8gb-128gb-cu-dep.html,Chưa có mô tả sạch.
+279,INFO,DESCRIPTION_EMPTY,description_text,vivo Y05 4GB 128GB - Cũ Đẹp,https://cellphones.com.vn/vivo-y05-4gb-128gb-cu-dep.html,Chưa có mô tả sạch.
+280,INFO,DESCRIPTION_EMPTY,description_text,Vivo V25 Pro 5G 8GB 128GB - Cũ Trầy Xước,https://cellphones.com.vn/vivo-v25-pro-5g-8gb-128gb-cu-tray-xuoc.html,Chưa có mô tả sạch.
+281,INFO,DESCRIPTION_EMPTY,description_text,Vivo Y27s 8GB 256GB - Cũ xước cấn,https://cellphones.com.vn/dien-thoai-vivo-y27s-8gb-256gb-cu-xuoc-can.html,Chưa có mô tả sạch.
+282,INFO,DESCRIPTION_EMPTY,description_text,vivo V40 Lite 8GB 256GB Cũ - Đẹp,https://cellphones.com.vn/dien-thoai-vivo-v40-lite-cu-dep.html,Chưa có mô tả sạch.
+283,INFO,DESCRIPTION_EMPTY,description_text,vivo Y17s 4GB 128GB - Cũ Trầy Xước,https://cellphones.com.vn/vivo-y17s-cu-tray-xuoc.html,Chưa có mô tả sạch.
+284,INFO,DESCRIPTION_EMPTY,description_text,Realme 15 Pro 5G 12GB 256GB - Cũ đẹp,https://cellphones.com.vn/realme-15-pro-5g-cu-dep.html,Chưa có mô tả sạch.
+285,INFO,DESCRIPTION_EMPTY,description_text,Realme C85 Pro 8GB 256GB - Cũ Đẹp,https://cellphones.com.vn/realme-c85-pro-8gb-256gb-cu-dep.html,Chưa có mô tả sạch.
+286,INFO,DESCRIPTION_EMPTY,description_text,realme 10 Pro Plus 8GB 128GB - Cũ trầy xước,https://cellphones.com.vn/realme-10-pro-plus-8gb-128gb-cu-tray-xuoc.html,Chưa có mô tả sạch.
+287,INFO,DESCRIPTION_EMPTY,description_text,Realme 15 5G 8GB 256GB - Cũ đẹp,https://cellphones.com.vn/realme-15-5g-8gb-256gb-cu-dep.html,Chưa có mô tả sạch.
+288,INFO,DESCRIPTION_EMPTY,description_text,Realme C33 4GB 64GB - Cũ Trầy Xước,https://cellphones.com.vn/realme-c33-4gb-64gb-cu-tray-xuoc.html,Chưa có mô tả sạch.
+289,INFO,DESCRIPTION_EMPTY,description_text,Realme C75 8GB 128GB - Cũ Đẹp,https://cellphones.com.vn/realme-c75-8gb-128gb-cu-dep.html,Chưa có mô tả sạch.
+290,INFO,DESCRIPTION_EMPTY,description_text,Realme GT Neo 5 SE 5G 12GB 256GB - Cũ Trầy Xước,https://cellphones.com.vn/realme-gt-neo-5-se-5g-cu-tray-xuoc.html,Chưa có mô tả sạch.
+291,INFO,DESCRIPTION_EMPTY,description_text,realme 16 Pro Plus 5G 12GB 256GB - Cũ Trầy Xước,https://cellphones.com.vn/realme-16-pro-plus-5g-12gb-256gb-cu-tray-xuoc.html,Chưa có mô tả sạch.
+292,INFO,DESCRIPTION_EMPTY,description_text,realme C61 (6GB 128GB) - Cũ Đẹp,https://cellphones.com.vn/dien-thoai-realme-c61-6gb-128gb-cu-dep.html,Chưa có mô tả sạch.
+293,INFO,DESCRIPTION_EMPTY,description_text,realme C51 4GB 64GB - Cũ Trầy Xước,https://cellphones.com.vn/realme-c51-4gb-64gb-cu-tray-xuoc.html,Chưa có mô tả sạch.
+294,INFO,DESCRIPTION_EMPTY,description_text,Realme C55 8GB 128GB - Cũ Xước Cấn,https://cellphones.com.vn/realme-c55-8gb-128gb-cu-xuoc-can.html,Chưa có mô tả sạch.
+295,INFO,DESCRIPTION_EMPTY,description_text,realme 12 8GB 256GB - Cũ đẹp,https://cellphones.com.vn/dien-thoai-realme-12-8gb-256gb-cu-dep.html,Chưa có mô tả sạch.
+296,INFO,DESCRIPTION_EMPTY,description_text,Realme 15T 5G 12GB 256GB - Cũ đẹp,https://cellphones.com.vn/realme-15t-5g-cu-dep.html,Chưa có mô tả sạch.
+297,INFO,DESCRIPTION_EMPTY,description_text,Realme C100i 4GB 64GB - Cũ đẹp,https://cellphones.com.vn/realme-c100i-4gb-64gb-cu-dep.html,Chưa có mô tả sạch.
+298,INFO,DESCRIPTION_EMPTY,description_text,realme C61 (4GB 128GB) - Cũ Đẹp,https://cellphones.com.vn/dien-thoai-realme-c61-cu-dep.html,Chưa có mô tả sạch.
+299,INFO,DESCRIPTION_EMPTY,description_text,ASUS ROG Phone 3 - Cũ Trầy xước,https://cellphones.com.vn/asus-rog-phone-3-cu-tray-xuoc.html,Chưa có mô tả sạch.
+300,INFO,DESCRIPTION_EMPTY,description_text,ASUS ROG Phone 5S 8GB 128GB - Cũ Xước Cấn,https://cellphones.com.vn/asus-rog-phone-5s-8gb-128gb-cu-xuoc-can.html,Chưa có mô tả sạch.
+301,INFO,DESCRIPTION_EMPTY,description_text,ASUS ROG Phone 7 16GB 512GB - Cũ Trầy Xước,https://cellphones.com.vn/asus-rog-phone-7-16gb-512gb-cu-tray-xuoc.html,Chưa có mô tả sạch.
+302,INFO,DESCRIPTION_EMPTY,description_text,ASUS ROG Phone 6 12GB 256GB - Cũ Đẹp,https://cellphones.com.vn/asus-rog-phone-6-12gb-256gb-cu-dep.html,Chưa có mô tả sạch.
+303,INFO,DESCRIPTION_EMPTY,description_text,ASUS ROG Phone 5S 16GB 512GB - Cũ Trầy Xước,https://cellphones.com.vn/asus-rog-phone-5s-16gb-512gb-cu-tray-xuoc.html,Chưa có mô tả sạch.
+304,INFO,DESCRIPTION_EMPTY,description_text,Nubia Red Magic 6s Pro Cyborg 12GB 128GB - Cũ Đẹp,https://cellphones.com.vn/nubia-red-magic-6s-pro-12gb-128gb-cu-dep.html,Chưa có mô tả sạch.
+305,INFO,DESCRIPTION_EMPTY,description_text,ASUS ROG Phone 7 Ultimate 16GB 512GB - Cũ Đẹp,https://cellphones.com.vn/rog-phone-7-ultimate-cu-dep.html,Chưa có mô tả sạch.
+306,INFO,DESCRIPTION_EMPTY,description_text,iPad 10.2 2021 WiFi 256GB - Cũ Đẹp,https://cellphones.com.vn/ipad-10-2-inch-2021-256gb-cu-dep.html,Chưa có mô tả sạch.
+307,INFO,DESCRIPTION_EMPTY,description_text,Máy Ảnh Kỹ Thuật Số Sony A5100 - Cũ Trầy Xước,https://cellphones.com.vn/may-anh-ky-thuat-so-sony-a5100-cu-tray-xuoc.html,Chưa có mô tả sạch.
+308,INFO,DESCRIPTION_EMPTY,description_text,ASUS ROG Phone 3 12/128GB TENCENT -Cũ Đẹp,https://cellphones.com.vn/asus-rog-phone-3-tencent-cu-dep.html,Chưa có mô tả sạch.
+309,INFO,DESCRIPTION_EMPTY,description_text,iPad A16 Wifi 128GB 2025 - Cũ Xước Cấn,https://cellphones.com.vn/ipad-a16-11-inch-cu-xuoc-can.html,Chưa có mô tả sạch.
+310,INFO,DESCRIPTION_EMPTY,description_text,Máy ảnh kỹ thuật số Sony Alpha A3000 - Cũ Trầy Xước,https://cellphones.com.vn/may-anh-ky-thuat-so-sony-alpha-a3000-cu-tray-xuoc.html,Chưa có mô tả sạch.
+311,INFO,DESCRIPTION_EMPTY,description_text,ASUS ROG Phone 6 Batman 12GB 256GB - Cũ Trầy Xước,https://cellphones.com.vn/asus-rog-phone-6-batman-12gb-256gb-cu-tray-xuoc.html,Chưa có mô tả sạch.
+312,INFO,DESCRIPTION_EMPTY,description_text,iPad 10.9 inch 2022 Wifi 64GB - Cũ Trầy Xước,https://cellphones.com.vn/ipad-10-9-inch-2022-64gb-cu-tray-xuoc.html,Chưa có mô tả sạch.
+313,INFO,DESCRIPTION_EMPTY,description_text,Máy ảnh Sony Alpha NEX-5N - Cũ Trầy Xước,https://cellphones.com.vn/may-anh-sony-alpha-nex-5n-cu-tray-xuoc.html,Chưa có mô tả sạch.
+314,INFO,DESCRIPTION_EMPTY,description_text,ASUS ROG Phone 6 12GB 128GB - Cũ Xước Cấn,https://cellphones.com.vn/asus-rog-phone-6-12gb-128gb-cu-xuoc-can.html,Chưa có mô tả sạch.
+315,INFO,DESCRIPTION_EMPTY,description_text,iPad A16 Wifi 256GB 2025 - Cũ Đẹp,https://cellphones.com.vn/ipad-a16-11-inch-256gb-cu-dep.html,Chưa có mô tả sạch.
+316,INFO,DESCRIPTION_EMPTY,description_text,Máy ảnh kỹ thuật số Sony Alpha A7C - Cũ đẹp,https://cellphones.com.vn/may-anh-ky-thuat-so-sony-alpha-a7c-cu-dep.html,Chưa có mô tả sạch.
+317,INFO,DESCRIPTION_EMPTY,description_text,ASUS ROG Phone 7 16GB 512GB - Cũ Xước Cấn,https://cellphones.com.vn/asus-rog-phone-7-16gb-512gb-cu-xuoc-can.html,Chưa có mô tả sạch.
+318,INFO,DESCRIPTION_EMPTY,description_text,iPad 10.9 inch 2022 Wifi 256GB - Cũ Đẹp,https://cellphones.com.vn/ipad-10-9-inch-2022-256gb-cu-dep.html,Chưa có mô tả sạch.
+319,INFO,DESCRIPTION_EMPTY,description_text,Máy ảnh kỹ thuật số Sony Alpha A7 II (A7M2) - Cũ trầy xước,https://cellphones.com.vn/may-anh-ky-thuat-so-sony-alpha-a7-ii-a7m2-tray-xuoc.html,Chưa có mô tả sạch.
+320,INFO,DESCRIPTION_EMPTY,description_text,ASUS ROG Phone 5S 16GB 256GB - Cũ đẹp,https://cellphones.com.vn/asus-rog-phone-5s-cu-dep.html,Chưa có mô tả sạch.
+321,INFO,DESCRIPTION_EMPTY,description_text,iPad 10.9 inch 2022 Wifi 64GB - Cũ Đẹp,https://cellphones.com.vn/ipad-10-9-inch-2022-64gb-cu-dep.html,Chưa có mô tả sạch.
+322,INFO,DESCRIPTION_EMPTY,description_text,Máy ảnh kỹ thuật số Sony A6500 - Cũ đẹp,https://cellphones.com.vn/may-anh-ky-thuat-so-sony-a6500-cu-dep.html,Chưa có mô tả sạch.
+323,INFO,DESCRIPTION_EMPTY,description_text,ASUS ROG Phone 6 Diablo 16GB 512GB - Cũ Trầy Xước,https://cellphones.com.vn/asus-rog-phone-6-diablo-cu-tray-xuoc.html,Chưa có mô tả sạch.
+324,INFO,DESCRIPTION_EMPTY,description_text,iPad 10.9 inch 2022 Wifi + 5G 64GB - Cũ Đẹp,https://cellphones.com.vn/ipad-10-9-inch-2022-wifi-5g-64gb-cu-dep.html,Chưa có mô tả sạch.
+325,INFO,DESCRIPTION_EMPTY,description_text,Máy ảnh Fujifilm Instax Mini 12 chụp ảnh lấy liền - Cũ Đẹp,https://cellphones.com.vn/may-anh-fujifilm-instax-camera-mini-12-cu-dep.html,Chưa có mô tả sạch.
+326,INFO,DESCRIPTION_EMPTY,description_text,ASUS ROG Phone 6 Diablo 16GB 512GB - Cũ Xước Cấn,https://cellphones.com.vn/asus-rog-phone-6-diablo-cu-xuoc-can.html,Chưa có mô tả sạch.
+327,INFO,DESCRIPTION_EMPTY,description_text,iPad Air 11 inch M4 Wifi 256GB 2026 - Cũ đẹp,https://cellphones.com.vn/apple-ipad-air-m4-11-inch-256gb-wifi-cu-dep.html,Chưa có mô tả sạch.
+328,INFO,DESCRIPTION_EMPTY,description_text,Máy ảnh kỹ thuật số Fujifilm X-S20 (Only Body) - Cũ Đẹp,https://cellphones.com.vn/may-anh-fujifilm-x-s20-cu-dep.html,Chưa có mô tả sạch.
+329,INFO,DESCRIPTION_EMPTY,description_text,ASUS ROG Phone 6 Batman 12GB 256GB - Cũ Đẹp,https://cellphones.com.vn/asus-rog-phone-6-batman-12gb-256gb-cu-dep.html,Chưa có mô tả sạch.
+330,INFO,DESCRIPTION_EMPTY,description_text,Máy ảnh kỹ thuật số Fujifilm X-T100 (Body) - Cũ Đẹp,https://cellphones.com.vn/may-anh-fujifilm-x-t100-cu-dep.html,Chưa có mô tả sạch.
+331,INFO,DESCRIPTION_EMPTY,description_text,ASUS ROG Phone 6 Diablo 16GB 512GB - Cũ Đẹp,https://cellphones.com.vn/asus-rog-phone-6-diablo-cu-dep.html,Chưa có mô tả sạch.
+332,INFO,DESCRIPTION_EMPTY,description_text,Máy ảnh kỹ thuật số Fujifilm X-M5 (Only Body) - Cũ Đẹp,https://cellphones.com.vn/may-anh-fujifilm-x-m5-cu-dep.html,Chưa có mô tả sạch.
+333,INFO,DESCRIPTION_EMPTY,description_text,Nokia 3210 4G - Cũ Đẹp,https://cellphones.com.vn/nokia-3210-4g-cu-dep.html,Chưa có mô tả sạch.
+333,REVIEW,FRACTIONAL_CAPACITY_SCHEMA,storage_gb,Nokia 3210 4G - Cũ Đẹp,https://cellphones.com.vn/nokia-3210-4g-cu-dep.html,"0.125 GB: schema Specification hiện integer, không được ép thành 0."
+334,INFO,DESCRIPTION_EMPTY,description_text,Máy ảnh Fujifilm Instax Mini 12 chụp ảnh lấy liền - Cũ Trầy Xước,https://cellphones.com.vn/may-anh-fujifilm-instax-camera-mini-12-cu-tray-xuoc.html,Chưa có mô tả sạch.
+335,INFO,DESCRIPTION_EMPTY,description_text,Nokia 220 4G - Cũ Trầy Xước,https://cellphones.com.vn/nokia-220-4g-cu-tray-xuoc.html,Chưa có mô tả sạch.
+335,REVIEW,FRACTIONAL_CAPACITY_SCHEMA,storage_gb,Nokia 220 4G - Cũ Trầy Xước,https://cellphones.com.vn/nokia-220-4g-cu-tray-xuoc.html,"0.125 GB: schema Specification hiện integer, không được ép thành 0."
+336,INFO,DESCRIPTION_EMPTY,description_text,iPad Air 11 inch M3 5G 128GB 2025 - Cũ Đẹp,https://cellphones.com.vn/ipad-air-m3-11-inch-5g-128gb-2025-cu-dep.html,Chưa có mô tả sạch.
+337,INFO,DESCRIPTION_EMPTY,description_text,Máy ảnh Fujifilm Instax Mini Evo - Cũ Đẹp,https://cellphones.com.vn/may-anh-fujifilm-instax-mini-evo-cu.html,Chưa có mô tả sạch.
+338,INFO,DESCRIPTION_EMPTY,description_text,Nokia C21 Plus 2GB 32GB - Cũ Đẹp,https://cellphones.com.vn/nokia-c21-plus-2gb-32gb-cu-dep.html,Chưa có mô tả sạch.
+339,INFO,DESCRIPTION_EMPTY,description_text,iPad Air 13 inch M3 Wifi 128GB 2025 - Cũ Đẹp,https://cellphones.com.vn/ipad-air-m3-13-inch-cu-dep.html,Chưa có mô tả sạch.
+340,INFO,DESCRIPTION_EMPTY,description_text,Máy ảnh Fujifilm Instax Mini Evo - Cũ Trầy Xước,https://cellphones.com.vn/may-anh-fujifilm-instax-mini-evo-cu-tray-xuoc.html,Chưa có mô tả sạch.
+341,INFO,DESCRIPTION_EMPTY,description_text,Nokia C30 2GB 32GB cũ đẹp,https://cellphones.com.vn/nokia-c30-2gb-cu-dep.html,Chưa có mô tả sạch.
+342,INFO,DESCRIPTION_EMPTY,description_text,iPad Air 13 inch M3 5G 128GB 2025 - Cũ đẹp,https://cellphones.com.vn/ipad-air-m3-13-inch-5g-cu-dep.html,Chưa có mô tả sạch.
+343,INFO,DESCRIPTION_EMPTY,description_text,Máy ảnh kỹ thuật số Fujifilm X-T3 (Body Only) - Cũ Trầy Xước,https://cellphones.com.vn/may-anh-ky-thuat-so-fujifilm-x-t3-cu-tray-xuoc.html,Chưa có mô tả sạch.
+344,INFO,DESCRIPTION_EMPTY,description_text,Nokia 105 4G Pro - Cũ Đẹp,https://cellphones.com.vn/nokia-105-4g-pro-cu-dep.html,Chưa có mô tả sạch.
+344,REVIEW,FRACTIONAL_CAPACITY_SCHEMA,storage_gb,Nokia 105 4G Pro - Cũ Đẹp,https://cellphones.com.vn/nokia-105-4g-pro-cu-dep.html,"0.125 GB: schema Specification hiện integer, không được ép thành 0."
+345,INFO,DESCRIPTION_EMPTY,description_text,iPad Air 6 M2 13 inch Wifi 256GB - Cũ Đẹp,https://cellphones.com.vn/ipad-air-6-m2-13-inch-256gb-cu-dep.html,Chưa có mô tả sạch.
+346,INFO,DESCRIPTION_EMPTY,description_text,Máy ảnh kỹ thuật số Fujifilm X-E4 - Cũ Đẹp,https://cellphones.com.vn/may-anh-ky-thuat-so-fujifilm-x-e4-cu-dep.html,Chưa có mô tả sạch.
+347,INFO,DESCRIPTION_EMPTY,description_text,Nokia 220 4G - Cũ Đẹp,https://cellphones.com.vn/nokia-220-4g-cu-dep.html,Chưa có mô tả sạch.
+347,REVIEW,FRACTIONAL_CAPACITY_SCHEMA,storage_gb,Nokia 220 4G - Cũ Đẹp,https://cellphones.com.vn/nokia-220-4g-cu-dep.html,"0.125 GB: schema Specification hiện integer, không được ép thành 0."
+348,INFO,DESCRIPTION_EMPTY,description_text,iPad Air 6 M2 11 inch Wifi 256GB - Cũ Đẹp,https://cellphones.com.vn/ipad-air-6-m2-11-inch-256gb-cu-dep.html,Chưa có mô tả sạch.
+349,INFO,DESCRIPTION_EMPTY,description_text,Máy ảnh kỹ thuật số Fujifilm X-E5 (Only Body) - Cũ Đẹp,https://cellphones.com.vn/may-anh-fujifilm-x-e5-cu-dep.html,Chưa có mô tả sạch.
+350,INFO,DESCRIPTION_EMPTY,description_text,Nokia 3210 4G - Cũ Trầy Xước,https://cellphones.com.vn/nokia-3210-4g-cu-tray-xuoc.html,Chưa có mô tả sạch.
+350,REVIEW,FRACTIONAL_CAPACITY_SCHEMA,storage_gb,Nokia 3210 4G - Cũ Trầy Xước,https://cellphones.com.vn/nokia-3210-4g-cu-tray-xuoc.html,"0.125 GB: schema Specification hiện integer, không được ép thành 0."
+351,INFO,DESCRIPTION_EMPTY,description_text,iPad Air 6 M2 11 inch 5G 256GB - Cũ Đẹp,https://cellphones.com.vn/ipad-air-6-m2-11-inch-256gb-5g-cu-dep.html,Chưa có mô tả sạch.
+352,INFO,DESCRIPTION_EMPTY,description_text,Máy ảnh kỹ thuật số Fujifilm X-H2S (Only Body) - Cũ Trầy Xước,https://cellphones.com.vn/may-anh-fujifilm-x-h2s-cu-tray-xuoc.html,Chưa có mô tả sạch.
+353,INFO,DESCRIPTION_EMPTY,description_text,Nokia 110 4G Pro - Cũ Đẹp,https://cellphones.com.vn/nokia-110-4g-pro-cu-dep.html,Chưa có mô tả sạch.
+353,REVIEW,FRACTIONAL_CAPACITY_SCHEMA,storage_gb,Nokia 110 4G Pro - Cũ Đẹp,https://cellphones.com.vn/nokia-110-4g-pro-cu-dep.html,"0.125 GB: schema Specification hiện integer, không được ép thành 0."
+354,INFO,DESCRIPTION_EMPTY,description_text,Máy ảnh kỹ thuật số Fujifilm X-T1 - Cũ Trầy Xước,https://cellphones.com.vn/may-anh-ky-thuat-so-fujifilm-x-t1-cu-tray-xuoc.html,Chưa có mô tả sạch.
+355,INFO,DESCRIPTION_EMPTY,description_text,Nokia 3210 4G - Cũ Xước Cấn,https://cellphones.com.vn/nokia-3210-4g-cu-xuoc-can.html,Chưa có mô tả sạch.
+355,REVIEW,FRACTIONAL_CAPACITY_SCHEMA,storage_gb,Nokia 3210 4G - Cũ Xước Cấn,https://cellphones.com.vn/nokia-3210-4g-cu-xuoc-can.html,"0.125 GB: schema Specification hiện integer, không được ép thành 0."
+356,INFO,DESCRIPTION_EMPTY,description_text,iPad Gen 10 10.9 inch 2022 Wifi 64GB - Cũ Trầy Xước,https://cellphones.com.vn/ipad-10-9-inch-2022-cu-tray-xuoc.html,Chưa có mô tả sạch.
+357,INFO,DESCRIPTION_EMPTY,description_text,Máy ảnh kỹ thuật số Fujifilm X-A2 - Cũ Trầy Xước,https://cellphones.com.vn/may-anh-ky-thuat-so-fujifilm-x-a2-cu-tray-xuoc.html,Chưa có mô tả sạch.
+358,INFO,DESCRIPTION_EMPTY,description_text,Nokia 105 4G Pro - Cũ Trầy Xước,https://cellphones.com.vn/nokia-105-4g-pro-cu-tray-xuoc.html,Chưa có mô tả sạch.
+358,REVIEW,FRACTIONAL_CAPACITY_SCHEMA,storage_gb,Nokia 105 4G Pro - Cũ Trầy Xước,https://cellphones.com.vn/nokia-105-4g-pro-cu-tray-xuoc.html,"0.125 GB: schema Specification hiện integer, không được ép thành 0."
+359,INFO,DESCRIPTION_EMPTY,description_text,Máy ảnh Fujifilm Instax Mini 12 chụp ảnh lấy liền - Cũ,https://cellphones.com.vn/may-anh-fujifilm-instax-camera-mini-12-cu.html,Chưa có mô tả sạch.
+360,INFO,DESCRIPTION_EMPTY,description_text,Nokia 8.3 5G Cũ đẹp,https://cellphones.com.vn/nokia-83-cu-dep.html,Chưa có mô tả sạch.
+361,INFO,DESCRIPTION_EMPTY,description_text,Máy ảnh kỹ thuật số Canon EOS 2000D - Cũ Đẹp,https://cellphones.com.vn/may-anh-ky-thuat-so-canon-eos-2000d-cu-dep.html,Chưa có mô tả sạch.
+362,INFO,DESCRIPTION_EMPTY,description_text,Nokia 3.4 Cũ Xước Cấn,https://cellphones.com.vn/nokia-34-cu-xuoc-can.html,Chưa có mô tả sạch.
+363,INFO,DESCRIPTION_EMPTY,description_text,Máy ảnh kỹ thuật số Canon EOS M5 - Cũ Trầy Xước,https://cellphones.com.vn/may-anh-ky-thuat-so-canon-eos-m5-cu-tray-xuoc.html,Chưa có mô tả sạch.
+364,INFO,DESCRIPTION_EMPTY,description_text,Nokia 8000 4G Cũ đẹp,https://cellphones.com.vn/nokia-8000-4g-cu-dep.html,Chưa có mô tả sạch.
+365,INFO,DESCRIPTION_EMPTY,description_text,Máy ảnh kỹ thuật số Canon EOS 800D - Cũ Đẹp,https://cellphones.com.vn/may-anh-ky-thuat-so-canon-eos-800d-cu-dep.html,Chưa có mô tả sạch.
+366,INFO,DESCRIPTION_EMPTY,description_text,Nokia C21 Plus 2GB 64GB - Cũ Xước Cấn,https://cellphones.com.vn/nokia-c21-plus-2gb-cu-xuoc-can.html,Chưa có mô tả sạch.
+367,INFO,DESCRIPTION_EMPTY,description_text,Máy ảnh kỹ thuật số Canon EOS M10 - Cũ đẹp,https://cellphones.com.vn/may-anh-ky-thuat-so-canon-eos-m10-cu-dep.html,Chưa có mô tả sạch.
+368,INFO,DESCRIPTION_EMPTY,description_text,Nokia 105 (2019) 2 SIM - Cũ Xước Cấn,https://cellphones.com.vn/nokia-105-dual-sim-2019-cu-xuoc-can.html,Chưa có mô tả sạch.
+369,INFO,DESCRIPTION_EMPTY,description_text,Nokia 8210 4G - Cũ Trầy Xước,https://cellphones.com.vn/nokia-8210-4g-cu-tray-xuoc.html,Chưa có mô tả sạch.
+369,REVIEW,FRACTIONAL_CAPACITY_SCHEMA,storage_gb,Nokia 8210 4G - Cũ Trầy Xước,https://cellphones.com.vn/nokia-8210-4g-cu-tray-xuoc.html,"0.125 GB: schema Specification hiện integer, không được ép thành 0."
+370,INFO,DESCRIPTION_EMPTY,description_text,Máy ảnh kỹ thuật số Canon EOS M3 - Cũ trầy xước,https://cellphones.com.vn/may-anh-ky-thuat-so-canon-eos-m3-tray-xuoc.html,Chưa có mô tả sạch.
+371,INFO,DESCRIPTION_EMPTY,description_text,Nokia G10 - Cũ trầy xước,https://cellphones.com.vn/nokia-g10-cu-tray-xuoc.html,Chưa có mô tả sạch.
+372,INFO,DESCRIPTION_EMPTY,description_text,Máy ảnh kỹ thuật số Canon EOS 60D - Cũ trầy xước,https://cellphones.com.vn/may-anh-ky-thuat-so-canon-eos-60d-cu-tray-xuoc.html,Chưa có mô tả sạch.
+373,INFO,DESCRIPTION_EMPTY,description_text,Nokia C31 4GB 128GB - Cũ Trầy Xước,https://cellphones.com.vn/nokia-c31-4gb-128gb-cu-tray-xuoc.html,Chưa có mô tả sạch.
+374,INFO,DESCRIPTION_EMPTY,description_text,Máy ảnh kỹ thuật số Canon EOS 200D - Cũ đẹp,https://cellphones.com.vn/may-anh-ky-thuat-so-canon-eos-200d-cu-dep.html,Chưa có mô tả sạch.
+375,INFO,DESCRIPTION_EMPTY,description_text,Nokia C31 4GB 128GB - Cũ Xước Cấn,https://cellphones.com.vn/nokia-c31-4gb-128gb-cu-xuoc-can.html,Chưa có mô tả sạch.
+376,INFO,DESCRIPTION_EMPTY,description_text,Máy ảnh kỹ thuật số Canon EOS M3 - Cũ Đẹp,https://cellphones.com.vn/may-anh-ky-thuat-so-canon-eos-m3-cu-dep.html,Chưa có mô tả sạch.
+377,INFO,DESCRIPTION_EMPTY,description_text,Infinix Note 30 8GB 256GB - Cũ Trầy Xước,https://cellphones.com.vn/infinix-note-30-8gb-256gb-cu-tray-xuoc.html,Chưa có mô tả sạch.
+378,INFO,DESCRIPTION_EMPTY,description_text,Máy ảnh kỹ thuật số Canon EOS 750D VN - Cũ đẹp,https://cellphones.com.vn/may-anh-ky-thuat-so-canon-eos-750d-vn-cu-dep.html,Chưa có mô tả sạch.
+379,INFO,DESCRIPTION_EMPTY,description_text,Infinix Note 50 8GB 256GB - Cũ trầy xước,https://cellphones.com.vn/dien-thoai-infinix-note-50-cu-tray-xuoc.html,Chưa có mô tả sạch.
+380,INFO,DESCRIPTION_EMPTY,description_text,Máy ảnh Canon EOS R100 - Cũ Đẹp,https://cellphones.com.vn/may-anh-canon-eos-r100-cu.html,Chưa có mô tả sạch.
+381,INFO,DESCRIPTION_EMPTY,description_text,Infinix Hot 50 Pro Plus 8GB 256GB - Cũ Đẹp,https://cellphones.com.vn/dien-thoai-infinix-hot-50-pro-plus-cu-dep.html,Chưa có mô tả sạch.
+382,INFO,DESCRIPTION_EMPTY,description_text,Máy ảnh kỹ thuật số Canon EOS R50 V - Cũ đẹp,https://cellphones.com.vn/may-anh-ky-thuat-so-canon-eos-r50-v-cu-dep.html,Chưa có mô tả sạch.
+383,INFO,DESCRIPTION_EMPTY,description_text,Infinix Note 30 8GB 256GB - Cũ Xước Cấn,https://cellphones.com.vn/infinix-note-30-8gb-256gb-cu-xuoc-can.html,Chưa có mô tả sạch.
+384,INFO,DESCRIPTION_EMPTY,description_text,Máy ảnh kỹ thuật số Canon EOS 6D II - Cũ đẹp,https://cellphones.com.vn/may-anh-ky-thuat-so-canon-eos-6d-ii-cu-dep.html,Chưa có mô tả sạch.
+385,INFO,DESCRIPTION_EMPTY,description_text,Máy ảnh kỹ thuật số Nikon Z30 (Body) - Cũ Đẹp,https://cellphones.com.vn/may-anh-nikon-z30-cu-dep.html,Chưa có mô tả sạch.
+386,INFO,DESCRIPTION_EMPTY,description_text,Infinix Hot 30i 4GB 128GB - Cũ Đẹp,https://cellphones.com.vn/infinix-hot-30i-cu-dep.html,Chưa có mô tả sạch.
+387,INFO,DESCRIPTION_EMPTY,description_text,Máy ảnh kỹ thuật số Nikon D3 - Cũ Xước Cấn,https://cellphones.com.vn/may-anh-ky-thuat-so-nikon-d3-cu-xuoc-can.html,Chưa có mô tả sạch.
+388,INFO,DESCRIPTION_EMPTY,description_text,Infinix Note 50 Pro 12GB 256GB - Cũ Đẹp,https://cellphones.com.vn/dien-thoai-infinix-note-50-pro-cu-dep.html,Chưa có mô tả sạch.
+389,INFO,DESCRIPTION_EMPTY,description_text,Máy ảnh kỹ thuật số Nikon DF - Cũ Trầy Xước,https://cellphones.com.vn/may-anh-ky-thuat-so-nikon-df-cu-tray-xuoc.html,Chưa có mô tả sạch.
+390,INFO,DESCRIPTION_EMPTY,description_text,Infinix Hot 40i 8GB 256GB - Cũ Trầy Xước,https://cellphones.com.vn/dien-thoai-infinix-hot-40i-8gb-256gb-cu-tray-xuoc.html,Chưa có mô tả sạch.
+391,INFO,DESCRIPTION_EMPTY,description_text,Máy ảnh kỹ thuật số Nikon Z7 II - Cũ Trầy Xước,https://cellphones.com.vn/may-anh-ky-thuat-so-nikon-z7-ii-cu-tray-xuoc.html,Chưa có mô tả sạch.
+392,INFO,DESCRIPTION_EMPTY,description_text,Infinix Hot 40i 4GB 128GB - Cũ Đẹp,https://cellphones.com.vn/dien-thoai-infinix-hot-40i-cu-dep.html,Chưa có mô tả sạch.
+393,INFO,DESCRIPTION_EMPTY,description_text,Máy ảnh kỹ thuật số Nikon D600 - Cũ đẹp,https://cellphones.com.vn/may-anh-ky-thuat-so-nikon-d600-cu-dep.html,Chưa có mô tả sạch.
+394,INFO,DESCRIPTION_EMPTY,description_text,Infinix Hot 30i 4GB 128GB - Cũ Xước Cấn,https://cellphones.com.vn/infinix-hot-30i-cu-xuoc-can.html,Chưa có mô tả sạch.
+395,INFO,DESCRIPTION_EMPTY,description_text,Máy ảnh kỹ thuật số Nikon D5600 - Cũ đẹp,https://cellphones.com.vn/may-anh-ky-thuat-so-nikon-d5600-cu-dep.html,Chưa có mô tả sạch.
+396,INFO,DESCRIPTION_EMPTY,description_text,Máy ảnh kỹ thuật số Nikon D7100 - Cũ Trầy Xước,https://cellphones.com.vn/may-anh-ky-thuat-so-nikon-d7100-cu-tray-xuoc.html,Chưa có mô tả sạch.
+397,INFO,DESCRIPTION_EMPTY,description_text,Infinix Hot 30i 8GB 128GB - Cũ Đẹp,https://cellphones.com.vn/infinix-hot-30i-8gb-128gb-cu-dep.html,Chưa có mô tả sạch.
+398,INFO,DESCRIPTION_EMPTY,description_text,Máy Ảnh Kỹ Thuật Số Nikon D7200 - Cũ Đẹp,https://cellphones.com.vn/may-anh-ky-thuat-so-nikon-d7200-cu-dep.html,Chưa có mô tả sạch.
+399,INFO,DESCRIPTION_EMPTY,description_text,TECNO CAMON 40 Pro 8GB 256GB - Cũ Xước Cấn,https://cellphones.com.vn/dien-thoai-tecno-camon-40-pro-8gb-256gb-cu-xuoc-can.html,Chưa có mô tả sạch.
+400,INFO,DESCRIPTION_EMPTY,description_text,Máy ảnh kỹ thuật số Nikon D5300 - Cũ trầy xước,https://cellphones.com.vn/may-anh-ky-thuat-so-nikon-d5300-cu-tray-xuoc.html,Chưa có mô tả sạch.
+401,INFO,DESCRIPTION_EMPTY,description_text,TECNO CAMON 40 Pro 8GB 256GB - Cũ Trầy Xước,https://cellphones.com.vn/dien-thoai-tecno-camon-40-pro-8gb-256gb-cu-tray-xuoc.html,Chưa có mô tả sạch.
+402,INFO,DESCRIPTION_EMPTY,description_text,Máy ảnh kỹ thuật số Nikon Z FC (Body) - Cũ Đẹp,https://cellphones.com.vn/may-anh-nikon-z-fc-cu-dep.html,Chưa có mô tả sạch.
+403,INFO,DESCRIPTION_EMPTY,description_text,Tecno Pova 6 Neo (8GB 128GB) - Cũ Đẹp,https://cellphones.com.vn/tecno-pova-6-neo-8gb-128gb-cu-dep.html,Chưa có mô tả sạch.
+404,INFO,DESCRIPTION_EMPTY,description_text,Tecno Pova 7 8GB 256GB - Cũ Đẹp,https://cellphones.com.vn/dien-thoai-tecno-pova-7-256gb-cu-dep.html,Chưa có mô tả sạch.
+405,INFO,DESCRIPTION_EMPTY,description_text,Máy ảnh kỹ thuật số Nikon D5300 - Cũ Xước Cấn,https://cellphones.com.vn/may-anh-ky-thuat-so-nikon-d5300-cu-xuoc-can.html,Chưa có mô tả sạch.
+406,INFO,DESCRIPTION_EMPTY,description_text,TECNO CAMON 30S 8GB 256GB - Cũ Trầy Xước,https://cellphones.com.vn/dien-thoai-tecno-camon-30s-cu-tray-xuoc.html,Chưa có mô tả sạch.
+407,INFO,DESCRIPTION_EMPTY,description_text,Máy ảnh kỹ thuật số Nikon D7100 - Cũ Xước Cấn,https://cellphones.com.vn/may-anh-ky-thuat-so-nikon-d7100-cu-xuoc-can.html,Chưa có mô tả sạch.
+408,INFO,DESCRIPTION_EMPTY,description_text,TECNO SPARK 30 Pro 8GB 256GB - Cũ Xước Cấn,https://cellphones.com.vn/dien-thoai-tecno-spark-30-pro-8gb-256gb-cu-xuoc-can.html,Chưa có mô tả sạch.
+409,INFO,DESCRIPTION_EMPTY,description_text,Máy ảnh kỹ thuật số Nikon D7100 - Cũ Đẹp,https://cellphones.com.vn/may-anh-ky-thuat-so-nikon-d7100-cu-dep.html,Chưa có mô tả sạch.
+410,INFO,DESCRIPTION_EMPTY,description_text,Tecno Pova 6 Neo 8GB 128GB - Cũ Xước Cấn,https://cellphones.com.vn/tecno-pova-6-neo-cu-xuoc-can.html,Chưa có mô tả sạch.
+411,INFO,DESCRIPTION_EMPTY,description_text,TECNO Spark 40 Pro 8GB 128GB - Cũ Đẹp,https://cellphones.com.vn/dien-thoai-tecno-spark-40-pro-8gb-128gb-cu-dep.html,Chưa có mô tả sạch.
+412,INFO,DESCRIPTION_EMPTY,description_text,TECNO CAMON 40 8GB 256GB - Cũ trầy xước,https://cellphones.com.vn/dien-thoai-tecno-camon-40-8gb-256gb-cu-tray-xuoc.html,Chưa có mô tả sạch.
+413,INFO,DESCRIPTION_EMPTY,description_text,TECNO CAMON 40 8GB 128GB - Cũ Trầy Xước,https://cellphones.com.vn/dien-thoai-tecno-camon-40-cu-tray-xuoc.html,Chưa có mô tả sạch.
+414,INFO,DESCRIPTION_EMPTY,description_text,Oneplus Ace 5 Pro 12GB 256GB - Cũ trầy xước,https://cellphones.com.vn/oneplus-ace-5-pro-12gb-256gb-cu-tray-xuoc.html,Chưa có mô tả sạch.
+415,INFO,DESCRIPTION_EMPTY,description_text,OnePlus Nord 3 5G 16GB 256GB - Cũ Trầy Xước,https://cellphones.com.vn/oneplus-nord-3-16gb-256gb-cu-tray-xuoc.html,Chưa có mô tả sạch.
+416,INFO,DESCRIPTION_EMPTY,description_text,Oneplus 10T 5G 8GB 128GB - Cũ Đẹp,https://cellphones.com.vn/oneplus-10t-8gb-128gb-cu-dep.html,Chưa có mô tả sạch.
+417,INFO,DESCRIPTION_EMPTY,description_text,Oneplus 10T 5G 16GB 256GB - Cũ Trầy Xước,https://cellphones.com.vn/oneplus-10t-16gb-256gb-cu-tray-xuoc.html,Chưa có mô tả sạch.
+418,INFO,DESCRIPTION_EMPTY,description_text,OnePlus Ace 3V 12GB 256GB - Cũ Đẹp,https://cellphones.com.vn/oneplus-ace-3v-12gb-256gb-cu-dep.html,Chưa có mô tả sạch.
+419,INFO,DESCRIPTION_EMPTY,description_text,OnePlus Nord CE 5G Cũ Đẹp,https://cellphones.com.vn/oneplus-nord-ce-5g-cu-dep.html,Chưa có mô tả sạch.
+420,INFO,DESCRIPTION_EMPTY,description_text,OnePlus 11 5G 16GB 256BGB - Cũ Đẹp,https://cellphones.com.vn/oneplus-11-5g-16gb-256gb-cu-dep.html,Chưa có mô tả sạch.
+421,INFO,DESCRIPTION_EMPTY,description_text,OnePlus 11 5G 8GB 128GB - Cũ Đẹp,https://cellphones.com.vn/oneplus-11-5g-8gb-128gb-cu-dep.html,Chưa có mô tả sạch.
+422,INFO,DESCRIPTION_EMPTY,description_text,OnePlus 11 5G 16GB 256BGB - Cũ Trầy Xước,https://cellphones.com.vn/oneplus-11-5g-16gb-256gb-cu-tray-xuoc.html,Chưa có mô tả sạch.
+423,INFO,DESCRIPTION_EMPTY,description_text,Oneplus Ace 5 Racing Edition 12GB 256GB - Cũ trầy xước,https://cellphones.com.vn/oneplus-ace-5-racing-edition-12gb-256gb-cu-tray-xuoc.html,Chưa có mô tả sạch.
+424,INFO,DESCRIPTION_EMPTY,description_text,OnePlus Nord 3 5G 16GB 256GB - Cũ Xước Cấn,https://cellphones.com.vn/oneplus-nord-3-16gb-256gb-cu-xuoc-can.html,Chưa có mô tả sạch.
+425,INFO,DESCRIPTION_EMPTY,description_text,OnePlus 11 5G 8GB 128GB - Cũ Trầy Xước,https://cellphones.com.vn/oneplus-11-5g-8gb-128gb-cu-tray-xuoc.html,Chưa có mô tả sạch.
+426,INFO,DESCRIPTION_EMPTY,description_text,Oneplus 10T 5G 8GB 128GB - Cũ Xước Cấn,https://cellphones.com.vn/oneplus-10t-8gb-128gb-cu-xuoc-can.html,Chưa có mô tả sạch.
+427,INFO,DESCRIPTION_EMPTY,description_text,OnePlus Nord 3 5G 16GB 256GB - Cũ Đẹp,https://cellphones.com.vn/oneplus-nord-3-16gb-256gb-cu-dep.html,Chưa có mô tả sạch.
+428,INFO,DESCRIPTION_EMPTY,description_text,OnePlus Nord CE 3 Lite - Cũ Trầy Xước,https://cellphones.com.vn/oneplus-nord-ce-3-lite-cu-tray-xuoc.html,Chưa có mô tả sạch.
+429,INFO,DESCRIPTION_EMPTY,description_text,OnePlus 11 5G 8GB 128GB - Cũ Xước Cấn,https://cellphones.com.vn/oneplus-11-5g-8gb-128gb-cu-xuoc-can.html,Chưa có mô tả sạch.
+430,INFO,DESCRIPTION_EMPTY,description_text,Oneplus Nord N10 5G 6GB 128GB - Cũ Xước Cấn,https://cellphones.com.vn/oneplus-nord-n10-5g-6gb-128gb-cu-xuoc-can.html,Chưa có mô tả sạch.
+431,INFO,DESCRIPTION_EMPTY,description_text,Sony Xperia 10VI 8GB 128GB - Cũ xước cấn,https://cellphones.com.vn/dien-thoai-sony-xperia-10-vi-cu-xuoc-can.html,Chưa có mô tả sạch.
+432,INFO,DESCRIPTION_EMPTY,description_text,Điện thoại Sony Xperia 10VI 8GB 128GB - Cũ Trầy Xước,https://cellphones.com.vn/dien-thoai-sony-xperia-10-vi-128gb-cu-tray-xuoc.html,Chưa có mô tả sạch.
+433,INFO,DESCRIPTION_EMPTY,description_text,Sony Xperia 1 VII 12GB 256GB - Cũ đẹp,https://cellphones.com.vn/dien-thoai-sony-xperia-1-vii-12gb-256gb-cu-dep.html,Chưa có mô tả sạch.
+434,INFO,DESCRIPTION_EMPTY,description_text,Điện thoại Sony Xperia 10V 8GB 128GB - Cũ Đẹp,https://cellphones.com.vn/dien-thoai-sony-xperia-10-vi-cu-dep.html,Chưa có mô tả sạch.
+435,INFO,DESCRIPTION_EMPTY,description_text,Điện thoại Sony Xperia 1VI 12GB 256GB - Cũ Trầy Xước,https://cellphones.com.vn/dien-thoai-sony-xperia-1-vi-cu-tray-xuoc.html,Chưa có mô tả sạch.
+436,INFO,DESCRIPTION_EMPTY,description_text,Điện thoại Sony Xperia 1V 12GB 256GB - Cũ Đẹp,https://cellphones.com.vn/sony-xperia-1-v-12gb-256gb-cu-dep.html,Chưa có mô tả sạch.
+437,INFO,DESCRIPTION_EMPTY,description_text,Sony Xperia 1VI 12GB 256GB - Cũ xước cấn,https://cellphones.com.vn/dien-thoai-sony-xperia-1-vi-cu-xuoc-can.html,Chưa có mô tả sạch.
+438,INFO,DESCRIPTION_EMPTY,description_text,Điện thoại Sony Xperia 1V 12GB 256GB - Cũ Trầy Xước,https://cellphones.com.vn/sony-xperia-1-v-12gb-256gb-cu-tray-xuoc.html,Chưa có mô tả sạch.
+439,INFO,DESCRIPTION_EMPTY,description_text,Sony Xperia 1 VII 12GB 256GB - Cũ trầy xước,https://cellphones.com.vn/dien-thoai-sony-xperia-1-vii-cu-tray-xuoc.html,Chưa có mô tả sạch.
+440,INFO,DESCRIPTION_EMPTY,description_text,Điện thoại Sony Xperia 1 V - Cũ Trầy Xước,https://cellphones.com.vn/sony-xperia-1-v-cu-tray-xuoc.html,Chưa có mô tả sạch.
+441,INFO,DESCRIPTION_EMPTY,description_text,Điện thoại Sony Xperia 1V 12GB 256GB - Cũ Xước Cấn,https://cellphones.com.vn/sony-xperia-1-v-12gb-256gb-cu-xuoc-can.html,Chưa có mô tả sạch.
+442,INFO,DESCRIPTION_EMPTY,description_text,Điện thoại Sony Xperia 10V 8GB 128GB - Cũ Trầy Xước,https://cellphones.com.vn/dien-thoai-sony-xperia-10-vi-cu-tray-xuoc.html,Chưa có mô tả sạch.
+443,INFO,DESCRIPTION_EMPTY,description_text,iPhone 18 Pro Max 256GB - Cũ đẹp,https://cellphones.com.vn/iphone-18-pro-max-256gb-cu-dep.html,Chưa có mô tả sạch.
+444,INFO,DESCRIPTION_EMPTY,description_text,iPhone 18 Pro 256GB - Cũ trầy xước,https://cellphones.com.vn/iphone-18-pro-256gb-cu-tray-xuoc.html,Chưa có mô tả sạch.
+445,INFO,DESCRIPTION_EMPTY,description_text,iPhone 18 Pro 256GB - Cũ đẹp,https://cellphones.com.vn/iphone-18-pro-256gb-cu-dep.html,Chưa có mô tả sạch.
+446,INFO,DESCRIPTION_EMPTY,description_text,iPhone 18 Pro Max 256GB - Cũ xước cấn,https://cellphones.com.vn/iphone-18-pro-max-256gb-cu-xuoc-can.html,Chưa có mô tả sạch.
+447,INFO,DESCRIPTION_EMPTY,description_text,iPhone 18 Pro Max 512GB - Cũ đẹp,https://cellphones.com.vn/iphone-18-pro-max-512gb-cu-dep.html,Chưa có mô tả sạch.
+448,INFO,DESCRIPTION_EMPTY,description_text,iPhone 18 Pro Max 512GB - Cũ xước cấn,https://cellphones.com.vn/iphone-18-pro-max-512gb-cu-xuoc-can.html,Chưa có mô tả sạch.
+449,INFO,DESCRIPTION_EMPTY,description_text,iPhone 17 Pro 256GB - Cũ Đẹp,https://cellphones.com.vn/iphone-17-pro-256gb-cu-dep.html,Chưa có mô tả sạch.
+450,INFO,DESCRIPTION_EMPTY,description_text,iPhone 17 Pro 256GB - Cũ Xước Cấn,https://cellphones.com.vn/iphone-17-pro-cu-xuoc-can.html,Chưa có mô tả sạch.
+451,INFO,DESCRIPTION_EMPTY,description_text,iPhone 17 Pro 256GB - Cũ Trầy Xước,https://cellphones.com.vn/iphone-17-pro-256gb-cu-tray-xuoc.html,Chưa có mô tả sạch.
+452,INFO,DESCRIPTION_EMPTY,description_text,iPhone 17 256GB - Cũ Đẹp,https://cellphones.com.vn/iphone-17-256gb-cu-dep.html,Chưa có mô tả sạch.
+453,INFO,DESCRIPTION_EMPTY,description_text,iPhone 17 256GB - Cũ Xước Cấn,https://cellphones.com.vn/iphone-17-256gb-cu-xuoc-can.html,Chưa có mô tả sạch.
+454,INFO,DESCRIPTION_EMPTY,description_text,iPhone 17 256GB - Cũ Trầy Xước,https://cellphones.com.vn/iphone-17-256gb-cu-tray-xuoc.html,Chưa có mô tả sạch.
+455,INFO,DESCRIPTION_EMPTY,description_text,iPhone 17e 256GB - Cũ trầy xước,https://cellphones.com.vn/iphone-17e-256gb-cu-tray-xuoc.html,Chưa có mô tả sạch.
+456,INFO,DESCRIPTION_EMPTY,description_text,iPhone 17 Pro 256GB 2 Sim - Cũ đẹp,https://cellphones.com.vn/iphone-17-pro-256gb-2-sim-cu-dep.html,Chưa có mô tả sạch.
+457,INFO,DESCRIPTION_EMPTY,description_text,iPhone 17 Pro Max 1TB - Cũ Đẹp,https://cellphones.com.vn/iphone-17-pro-max-1tb-cu-dep.html,Chưa có mô tả sạch.
+458,INFO,DESCRIPTION_EMPTY,description_text,iPhone 17 Pro Max 256GB 2 Sim - Cũ đẹp,https://cellphones.com.vn/iphone-17-pro-max-256gb-2-sim-cu-dep.html,Chưa có mô tả sạch.
+459,INFO,DESCRIPTION_EMPTY,description_text,iPhone 17 Pro Max 1TB - Cũ Xước Cấn,https://cellphones.com.vn/iphone-17-pro-max-1tb-cu-xuoc-can.html,Chưa có mô tả sạch.
+460,INFO,DESCRIPTION_EMPTY,description_text,iPhone 17 Pro Max 1TB - Cũ Trầy Xước,https://cellphones.com.vn/iphone-17-pro-max-1tb-cu-tray-xuoc.html,Chưa có mô tả sạch.
+461,INFO,DESCRIPTION_EMPTY,description_text,iPhone Air 256GB - Cũ Trầy Xước,https://cellphones.com.vn/iphone-air-256gb-cu-tray-xuoc.html,Chưa có mô tả sạch.
+462,INFO,DESCRIPTION_EMPTY,description_text,iPhone Air 256GB - Cũ Đẹp,https://cellphones.com.vn/iphone-air-256gb-cu-dep.html,Chưa có mô tả sạch.
+463,INFO,DESCRIPTION_EMPTY,description_text,iPhone Air 256GB - Cũ Xước Cấn,https://cellphones.com.vn/iphone-air-256gb-cu-xuoc-can.html,Chưa có mô tả sạch.
+464,INFO,DESCRIPTION_EMPTY,description_text,iPhone Air 512GB - Cũ Đẹp,https://cellphones.com.vn/iphone-air-512gb-cu-dep.html,Chưa có mô tả sạch.
+465,INFO,DESCRIPTION_EMPTY,description_text,iPhone Air 512GB - Cũ Trầy Xước,https://cellphones.com.vn/iphone-air-512gb-cu-tray-xuoc.html,Chưa có mô tả sạch.
+466,INFO,DESCRIPTION_EMPTY,description_text,iPhone Air 512GB - Cũ Xước Cấn,https://cellphones.com.vn/iphone-air-512gb-cu-xuoc-can.html,Chưa có mô tả sạch.
+467,INFO,DESCRIPTION_EMPTY,description_text,iPhone 16 Pro 128GB - Cũ Đẹp,https://cellphones.com.vn/iphone-16-pro-cu-dep.html,Chưa có mô tả sạch.
+468,INFO,DESCRIPTION_EMPTY,description_text,iPhone 16 Plus 128GB - Cũ Đẹp,https://cellphones.com.vn/iphone-16-plus-cu-dep.html,Chưa có mô tả sạch.
+469,INFO,DESCRIPTION_EMPTY,description_text,iPhone 16 Pro 128GB - Cũ Trầy Xước,https://cellphones.com.vn/iphone-16-pro-cu-tray-xuoc.html,Chưa có mô tả sạch.
+470,INFO,DESCRIPTION_EMPTY,description_text,iPhone 16 Pro Max 512GB - Cũ Trầy Xước,https://cellphones.com.vn/iphone-16-pro-max-512gb-ch-vna-cu-tray-xuoc.html,Chưa có mô tả sạch.
+471,INFO,DESCRIPTION_EMPTY,description_text,iPhone 16 Pro 256GB - Cũ Trầy Xước,https://cellphones.com.vn/iphone-16-pro-256gb-cu-tray-xuoc.html,Chưa có mô tả sạch.
+472,INFO,DESCRIPTION_EMPTY,description_text,iPhone 16 Plus 128GB - Cũ Trầy Xước,https://cellphones.com.vn/iphone-16-plus-cu-tray-xuoc.html,Chưa có mô tả sạch.
+473,INFO,DESCRIPTION_EMPTY,description_text,iPhone 16 Pro 256GB - Cũ Đẹp,https://cellphones.com.vn/iphone-16-pro-256gb-cu-dep.html,Chưa có mô tả sạch.
+474,INFO,DESCRIPTION_EMPTY,description_text,iPhone 16 Pro Max 512GB - Cũ Đẹp,https://cellphones.com.vn/iphone-16-pro-max-512gb-cu-dep.html,Chưa có mô tả sạch.
+475,INFO,DESCRIPTION_EMPTY,description_text,iPhone 16 Pro 128GB - Cũ Xước Cấn,https://cellphones.com.vn/iphone-16-pro-cu-xuoc-can.html,Chưa có mô tả sạch.
+476,INFO,DESCRIPTION_EMPTY,description_text,iPhone 16 Pro Max 512GB - Cũ Xước Cấn,https://cellphones.com.vn/iphone-16-pro-max-512gb-cu-xuoc-can.html,Chưa có mô tả sạch.
+477,INFO,DESCRIPTION_EMPTY,description_text,iPhone 16e 128GB - Cũ Xước Cấn,https://cellphones.com.vn/iphone-16e-128gb-cu-xuoc-can.html,Chưa có mô tả sạch.
+478,INFO,DESCRIPTION_EMPTY,description_text,Điện thoại iPhone 16 Pro Max 256GB 2 Sim - Cũ trầy xước,https://cellphones.com.vn/iphone-16-pro-max-256gb-2-sim-cu-tray-xuoc.html,Chưa có mô tả sạch.
+479,INFO,DESCRIPTION_EMPTY,description_text,iPhone 16 128GB - Cũ Đẹp,https://cellphones.com.vn/iphone-16-128gb-cu-dep.html,Chưa có mô tả sạch.
+480,INFO,DESCRIPTION_EMPTY,description_text,iPhone 16 Pro 512GB - Cũ Đẹp,https://cellphones.com.vn/iphone-16-pro-512gb-cu-dep.html,Chưa có mô tả sạch.
+481,INFO,DESCRIPTION_EMPTY,description_text,iPhone 16 Pro Max 1TB - Cũ Đẹp,https://cellphones.com.vn/iphone-16-pro-max-1tb-cu-dep.html,Chưa có mô tả sạch.
+482,INFO,DESCRIPTION_EMPTY,description_text,iPhone 16 256GB - Cũ Đẹp,https://cellphones.com.vn/iphone-16-256gb-cu-dep.html,Chưa có mô tả sạch.
+483,INFO,DESCRIPTION_EMPTY,description_text,iPhone 16 Plus 128GB - Cũ Xước Cấn,https://cellphones.com.vn/iphone-16-plus-cu-xuoc-can.html,Chưa có mô tả sạch.
+484,INFO,DESCRIPTION_EMPTY,description_text,iPhone 16 Pro 256GB - Cũ Xước Cấn,https://cellphones.com.vn/iphone-16-pro-256gb-cu-xuoc-can.html,Chưa có mô tả sạch.
+485,INFO,DESCRIPTION_EMPTY,description_text,iPhone 16e 128GB - Cũ Trầy Xước,https://cellphones.com.vn/iphone-16e-128gb-cu-tray-xuoc.html,Chưa có mô tả sạch.
+486,INFO,DESCRIPTION_EMPTY,description_text,Điện thoại iPhone 16 Pro Max 256GB 2 Sim - Cũ đẹp,https://cellphones.com.vn/iphone-16-pro-max-256gb-2-sim-cu-dep.html,Chưa có mô tả sạch.
+487,INFO,DESCRIPTION_EMPTY,description_text,iPhone 16 128GB - Cũ Xước Cấn,https://cellphones.com.vn/iphone-16-128gb-cu-xuoc-can.html,Chưa có mô tả sạch.
+488,INFO,DESCRIPTION_EMPTY,description_text,iPhone 16 128GB - Cũ Trầy Xước,https://cellphones.com.vn/iphone-16-128gb-cu-tray-xuoc.html,Chưa có mô tả sạch.
+489,INFO,DESCRIPTION_EMPTY,description_text,iPhone 16 Pro 512GB - Cũ Xước Cấn,https://cellphones.com.vn/iphone-16-pro-512gb-cu-xuoc-can.html,Chưa có mô tả sạch.
+490,INFO,DESCRIPTION_EMPTY,description_text,iPhone 16 Pro 512GB - Cũ Trầy Xước,https://cellphones.com.vn/iphone-16-pro-512gb-cu-tray-xuoc.html,Chưa có mô tả sạch.
+491,INFO,DESCRIPTION_EMPTY,description_text,iPhone 16 Pro Max 1TB - Cũ Xước Cấn,https://cellphones.com.vn/iphone-16-pro-max-1tb-cu-xuoc-can.html,Chưa có mô tả sạch.
+492,INFO,DESCRIPTION_EMPTY,description_text,iPhone 16 Pro Max 1TB - Cũ Trầy Xước,https://cellphones.com.vn/iphone-16-pro-max-1tb-cu-tray-xuoc.html,Chưa có mô tả sạch.
+493,INFO,DESCRIPTION_EMPTY,description_text,iPhone 16 256GB - Cũ Xước Cấn,https://cellphones.com.vn/iphone-16-256gb-cu-xuoc-can.html,Chưa có mô tả sạch.
+494,INFO,DESCRIPTION_EMPTY,description_text,iPhone 16 256GB - Cũ Trầy Xước,https://cellphones.com.vn/iphone-16-256gb-cu-tray-xuoc.html,Chưa có mô tả sạch.
+495,INFO,DESCRIPTION_EMPTY,description_text,iPhone 15 128GB - Cũ Trầy Xước,https://cellphones.com.vn/iphone-15-cu-tray-xuoc.html,Chưa có mô tả sạch.
+496,INFO,DESCRIPTION_EMPTY,description_text,iPhone 15 128GB - Cũ Đẹp,https://cellphones.com.vn/iphone-15-cu-dep.html,Chưa có mô tả sạch.
+497,INFO,DESCRIPTION_EMPTY,description_text,iPhone 15 256GB - Cũ Xước Cấn,https://cellphones.com.vn/iphone-15-256gb-cu-xuoc-can.html,Chưa có mô tả sạch.
+498,INFO,DESCRIPTION_EMPTY,description_text,iPhone 15 128GB - Cũ Xước Cấn,https://cellphones.com.vn/iphone-15-cu-xuoc-can.html,Chưa có mô tả sạch.
+499,INFO,DESCRIPTION_EMPTY,description_text,iPhone 15 Pro 256GB - Cũ Trầy Xước,https://cellphones.com.vn/iphone-15-pro-256gb-cu-tray-xuoc.html,Chưa có mô tả sạch.
+500,INFO,DESCRIPTION_EMPTY,description_text,iPhone 15 Pro 256GB - Cũ Đẹp,https://cellphones.com.vn/iphone-15-pro-256gb-cu-dep.html,Chưa có mô tả sạch.
+501,INFO,DESCRIPTION_EMPTY,description_text,iPhone 15 Plus 256GB - Cũ Đẹp,https://cellphones.com.vn/iphone-15-plus-256gb-cu-dep.html,Chưa có mô tả sạch.

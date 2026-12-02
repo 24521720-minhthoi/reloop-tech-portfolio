@@ -1,0 +1,10 @@
+import { apiRequest, AccountProfile } from "./api-client";
+import { Listing, ShippingAddress } from "./shop-api";
+export type SavedAddress = ShippingAddress & { address_id: string; label: string; is_default: boolean };
+export type AddressInput = Omit<SavedAddress, "address_id">;
+export type Wishlist = { listing_ids: string[]; items: { listing_id: string; saved_at: string; listing: Listing | null }[] };
+export const getProfile = () => apiRequest<AccountProfile>("/auth/profile");
+export const getAddresses = () => apiRequest<SavedAddress[]>("/buyer/addresses");
+export const saveAddress = (input: AddressInput, id?: string) => apiRequest<SavedAddress>(`/buyer/addresses${id ? `/${encodeURIComponent(id)}` : ""}`, { method: id ? "PUT" : "POST", body: JSON.stringify(input) });
+export const deleteAddress = (id: string) => apiRequest(`/buyer/addresses/${encodeURIComponent(id)}`, { method: "DELETE" });
+export const getWishlist = () => apiRequest<Wishlist>("/buyer/wishlist");

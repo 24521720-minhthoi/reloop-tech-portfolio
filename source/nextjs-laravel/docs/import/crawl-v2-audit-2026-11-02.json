@@ -1,0 +1,99 @@
+{
+  "checked_at": "2026-11-02",
+  "file": "D:\\reloop-tech\\v2\\products-reloop-500-v2.csv",
+  "csv_sha256": "fb245f73d24a2df3afa8c8ca75275f5adf652917fa5f452324ac53eb7c072e05",
+  "original_sha256": "9de30e1aa8e65d195727e63aff1bfc912783027e664c7cda8a0728c622b59f8f",
+  "rows": 500,
+  "columns": 28,
+  "utf8_bom": true,
+  "source_copy_matches": true,
+  "unique_source_keys": 500,
+  "native_variant_ids": 465,
+  "changed_cells": 117,
+  "changed_rows": 116,
+  "changes_by_field": {
+    "description_text": 89,
+    "storage_gb": 26,
+    "ram_gb": 2
+  },
+  "checks": {
+    "cached_html_hash_and_timestamp": 500,
+    "description_blocks_in_product_dom": 164,
+    "description_rows_with_provenance": 88,
+    "recovered_capacity_source_checked": 28
+  },
+  "selector_index_fallbacks": [
+    [
+      176,
+      "#cpsContentSEO p [block 29]"
+    ],
+    [
+      388,
+      "#cpsContentSEO p [block 42]"
+    ],
+    [
+      388,
+      "#cpsContentSEO p [block 45]"
+    ],
+    [
+      388,
+      "#cpsContentSEO p [block 51]"
+    ],
+    [
+      467,
+      "#cpsContentSEO p [block 29]"
+    ]
+  ],
+  "unresolved_rows": 3864,
+  "missing_by_field": {
+    "source_site": 0,
+    "source_product_id": 0,
+    "source_variant_id": 35,
+    "source_url": 0,
+    "crawled_at": 0,
+    "title": 0,
+    "category": 0,
+    "brand": 0,
+    "model_name": 0,
+    "ram_gb": 195,
+    "storage_gb": 72,
+    "color": 35,
+    "condition_label_source": 0,
+    "price_vnd": 0,
+    "original_price_vnd": 115,
+    "availability_source": 0,
+    "image_url": 0,
+    "gallery_urls_json": 0,
+    "description_text": 412,
+    "specs_json": 0,
+    "warranty_text_source": 500,
+    "accessories_text_source": 500,
+    "defects_text_source": 500,
+    "battery_health_percent_source": 500,
+    "product_weight_g": 500,
+    "product_dimensions_mm_json": 500,
+    "data_origin": 0,
+    "import_status": 0
+  },
+  "availability": {
+    "IN_STOCK": 284,
+    "OUT_OF_STOCK": 216
+  },
+  "supplied_review_warnings": 12,
+  "supplied_review_distinct_rows": 11,
+  "residual_description_review_rows": [
+    176,
+    192,
+    477,
+    485,
+    58
+  ],
+  "evidence_errors": 0,
+  "network_requests": 0,
+  "database_imported": false,
+  "limitations": [
+    "Đối chiếu HTML/cache, không xác minh lại giá hoặc tồn tại website hiện tại.",
+    "Không chạy lại bộ kiểm thử C#; số 79 kiểm thử do báo cáo crawler cung cấp.",
+    "Không kiểm tra trực quan tất cả ảnh hoặc xác nhận mọi thông số do nguồn công bố."
+  ]
+}

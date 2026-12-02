@@ -1,0 +1,84 @@
+{
+  "checked_at": "2026-11-02",
+  "source_file": "D:\\crawlerlab3\\exports\\reloop\\products-reloop-500.csv",
+  "sha256": "9de30e1aa8e65d195727e63aff1bfc912783027e664c7cda8a0728c622b59f8f",
+  "workspace_copy_identical": true,
+  "csv_rows": 500,
+  "columns": 28,
+  "headers_match_template": true,
+  "utf8_bom": true,
+  "categories": {
+    "Điện thoại": 259,
+    "Laptop": 80,
+    "Máy tính bảng": 91,
+    "Máy ảnh": 70
+  },
+  "availability": {
+    "IN_STOCK": 284,
+    "OUT_OF_STOCK": 216
+  },
+  "brands": 24,
+  "duplicates": {
+    "source_keys": [],
+    "native_variant_ids": [],
+    "titles": [
+      [
+        149,
+        172
+      ]
+    ]
+  },
+  "missing": {
+    "source_site": 0,
+    "source_product_id": 0,
+    "source_variant_id": 35,
+    "source_url": 0,
+    "crawled_at": 0,
+    "title": 0,
+    "category": 0,
+    "brand": 0,
+    "model_name": 0,
+    "ram_gb": 197,
+    "storage_gb": 98,
+    "color": 35,
+    "condition_label_source": 0,
+    "price_vnd": 0,
+    "original_price_vnd": 115,
+    "availability_source": 0,
+    "image_url": 0,
+    "gallery_urls_json": 0,
+    "description_text": 499,
+    "specs_json": 0,
+    "warranty_text_source": 500,
+    "accessories_text_source": 500,
+    "defects_text_source": 500,
+    "battery_health_percent_source": 500,
+    "product_weight_g": 500,
+    "product_dimensions_mm_json": 500,
+    "data_origin": 0,
+    "import_status": 0
+  },
+  "independent_cached_evidence_checks": {
+    "cached_html_hash": 500,
+    "cached_timestamp": 500,
+    "h1_title": 500,
+    "published_product_sku": 500,
+    "active_variant_price_and_color": 465,
+    "gallery_with_prior_http_records": 500,
+    "unvaried_offer_price": 35
+  },
+  "unique_gallery_images_with_prior_http_record": 984,
+  "issues_by_code": {
+    "DESCRIPTION_EMPTY": 499,
+    "LAPTOP_STORAGE_UNPARSED": 27,
+    "FRACTIONAL_CAPACITY_SCHEMA": 9
+  },
+  "network_requests_this_review": 0,
+  "database_imported": false,
+  "limitations": [
+    "Đối chiếu HTML lưu trong batch; không xác minh lại giá/tồn hiện tại.",
+    "HTTP ảnh theo log crawler; chưa tải mới hoặc xác nhận trực quan tất cả ảnh/biến thể.",
+    "Không xác nhận tính đúng kỹ thuật của mọi thông số website nguồn công bố.",
+    "Không chạy lại bộ kiểm thử C# của crawler."
+  ]
+}

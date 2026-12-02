@@ -1,0 +1,46 @@
+:root {
+  --font-sans: "Be Vietnam Pro", Arial, sans-serif;
+  --paper: #ffffff;
+  --canvas: #ffffff;
+  --surface-tint: #eef6fa;
+  --ink: #10293a;
+  --text: #183448;
+  --text-secondary: #37596d;
+  --on-ink: #ffffff;
+  --on-ink-secondary: #d8edf7;
+  --ink-line: #31546b;
+  --line: #cddfea;
+  --line-strong: #8aafc4;
+  --field-line: #507d96;
+  --brand-primary: #c43c0b;
+  --accent-hover: #9b2b05;
+  --accent-bright: #ef5b24;
+  --brand: var(--accent-bright);
+  --brand-strong: var(--brand-primary);
+  --focus: #a52f08;
+  --background: 0 0% 100%;
+  --foreground: 203 57% 15%;
+  --primary: 16 89% 41%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 202 55% 96%;
+  --secondary-foreground: 204 50% 22%;
+  --muted: 202 55% 98%;
+  --muted-foreground: 203 33% 32%;
+  --border: 202 40% 84%;
+  --input: 202 30% 45%;
+  --ring: 16 89% 41%;
+}
+
+html { scroll-padding-top: 180px; }
+body { font-family: var(--font-sans); color: var(--ink); font-size: 16px; line-height: 1.65; text-rendering: optimizeLegibility; }
+button, input, select, textarea { font: inherit; }
+input::placeholder, textarea::placeholder { color: var(--text-secondary); opacity: 1; }
+input, select, textarea { accent-color: var(--brand-primary); }
+input:disabled, select:disabled, textarea:disabled { color: var(--text-secondary); -webkit-text-fill-color: var(--text-secondary); opacity: 1; background: var(--surface-tint); }
+button, summary, a { touch-action: manipulation; }
+button:disabled { cursor: not-allowed; }
+:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }
+::selection { background: #d8edf7; color: var(--ink); }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }
+}

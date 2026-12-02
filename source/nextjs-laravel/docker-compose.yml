@@ -1,0 +1,162 @@
+services:
+  ollama:
+    image: ollama/ollama:latest
+    container_name: reloop_ollama
+    profiles: ["local-ai"]
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:11434:11434"
+    volumes:
+      - reloop_ollama_data:/root/.ollama
+    environment:
+      OLLAMA_NUM_PARALLEL: 1
+      OLLAMA_MAX_LOADED_MODELS: 1
+      OLLAMA_KEEP_ALIVE: 3m
+    mem_limit: 3g
+    cpus: 4
+    networks:
+      - reloop_network
+  mailpit:
+    image: axllent/mailpit:v1.27.4
+    container_name: reloop_mailpit
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:8025:8025"
+    volumes:
+      - reloop_mail_data:/data
+    environment:
+      MP_DATABASE: /data/mailpit.db
+      MP_MAX_MESSAGES: 1000
+    networks:
+      - reloop_network
+  # ----------------------------------------------------
+  # 1. APP CONTAINER (PHP 8.2 FPM)
+  # ----------------------------------------------------
+  app:
+    image: reloop-tech-app
+    build:
+      context: .
+      dockerfile: Dockerfile
+      args:
+        user: reloop
+        uid: 1000
+    container_name: reloop_app
+    restart: unless-stopped
+    working_dir: /var/www/html
+    entrypoint: ["sh", "/var/www/html/docker/php/entrypoint.sh"]
+    command: ["php-fpm"]
+    volumes:
+      - ./:/var/www/html
+      # Keep Composer's thousands of files on Docker's Linux filesystem.
+      - reloop_vendor:/var/www/html/vendor
+      - ./vendor:/var/www/host-vendor:ro
+      - ./docker/php/local.ini:/usr/local/etc/php/conf.d/local.ini:ro
+    networks:
+      reloop_network:
+        aliases:
+          - reloop_app
+          - app
+    depends_on:
+      db:
+        condition: service_healthy
+
+  scheduler:
+    image: reloop-tech-app
+    container_name: reloop_scheduler
+    restart: unless-stopped
+    working_dir: /var/www/html
+    entrypoint: ["php", "artisan", "schedule:work"]
+    volumes:
+      - ./:/var/www/html
+      - reloop_vendor:/var/www/html/vendor
+      - ./docker/php/local.ini:/usr/local/etc/php/conf.d/local.ini:ro
+    networks:
+      - reloop_network
+    depends_on:
+      - app
+
+  reverb:
+    image: reloop-tech-app
+    container_name: reloop_reverb
+    restart: unless-stopped
+    working_dir: /var/www/html
+    entrypoint: ["php", "artisan", "reverb:start", "--host=0.0.0.0", "--port=8080"]
+    ports:
+      - "127.0.0.1:8085:8080"
+    volumes:
+      - ./:/var/www/html
+      - reloop_vendor:/var/www/html/vendor
+      - ./docker/php/local.ini:/usr/local/etc/php/conf.d/local.ini:ro
+    networks:
+      - reloop_network
+    depends_on:
+      - app
+
+  # ----------------------------------------------------
+  # 2. WEB CONTAINER (NGINX WEB SERVER)
+  # ----------------------------------------------------
+  web:
+    image: nginx:alpine
+    container_name: reloop_web
+    restart: unless-stopped
+    ports:
+      - "8000:80"
+    volumes:
+      - ./:/var/www/html:ro
+      - ./docker/nginx/default.conf:/etc/nginx/conf.d/default.conf:ro
+    networks:
+      reloop_network:
+        aliases:
+          - reloop_web
+          - web
+    depends_on:
+      - app
+
+  # ----------------------------------------------------
+  # 3. DATABASE CONTAINER (MYSQL 8.0)
+  # ----------------------------------------------------
+  db:
+    image: mysql:8.0
+    container_name: reloop_db
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:${DB_FORWARD_PORT:-3306}:3306"
+    environment:
+      MYSQL_DATABASE: ${DB_DATABASE:-reloop_tech}
+      MYSQL_USER: ${DB_USERNAME:-reloop_user}
+      MYSQL_PASSWORD: ${DB_PASSWORD:-reloop_password}
+      MYSQL_ROOT_PASSWORD: ${DB_ROOT_PASSWORD:-root_password}
+    volumes:
+      - reloop_db_data:/var/lib/mysql
+    networks:
+      reloop_network:
+        aliases:
+          - reloop_db
+          - db
+    command: >
+      --default-authentication-plugin=mysql_native_password
+      --character-set-server=utf8mb4
+      --collation-server=utf8mb4_unicode_ci
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "localhost", "-u", "root", "-p${DB_ROOT_PASSWORD:-root_password}"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+      start_period: 15s
+
+# ----------------------------------------------------
+# NETWORKS & VOLUMES
+# ----------------------------------------------------
+networks:
+  reloop_network:
+    driver: bridge
+
+volumes:
+  reloop_ollama_data:
+    driver: local
+  reloop_mail_data:
+    driver: local
+  reloop_vendor:
+    driver: local
+  reloop_db_data:
+    driver: local

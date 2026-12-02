@@ -1,0 +1,7 @@
+.git
+.data
+.env*
+outputs
+node_modules
+.next
+db/schema.sqlite.reference.sql

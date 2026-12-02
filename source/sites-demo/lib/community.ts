@@ -1,0 +1,16 @@
+"use client";
+
+export type MediaFile = { index: number; name: string; mime: string; url: string };
+export type ThreadMessage = { id: number; client_id: string; body: string | null; sender_id: string; sender_name: string; sender_role: string; created_at: string; attachments: MediaFile[] };
+export type ChatRoom = { request_id: string; tracking_code: string; logistics_status: string; viewer_id: string; channel: string; writable: boolean; closed: boolean; state_message: string; inspector: { user_id: string; full_name: string; online: boolean } | null };
+export type Review = { review_id: string; listing_id: string; rating: number; title: string; body: string; status: string; customer_name: string; customer_email?: string; verified_purchase: boolean; product_name: string; created_at: string; media: MediaFile[]; official_reply?: string; replied_at?: string; moderation_note?: string; order_id?: string; order_item_id?: string };
+export type ReviewSummary = { total: number; average: number; positive_percent: number; ratings: { rating: number; total: number }[]; pending?: number; submitted?: number };
+export type DisputeRow = { dispute_id: string; case_code: string; kind: "B2C" | "C2B"; title: string; reason: string; priority: string; status: string; customer_name: string; product_name: string; order_id?: string; listing_id?: string; request_id?: string; created_at: string };
+export type DisputeDetail = DisputeRow & { device_value: number; description: string; evidence: MediaFile[]; inspection_evidence: { id: number; note: string; attachments: MediaFile[]; created_at: string }[]; messages: ThreadMessage[]; viewer_id: string; writable: boolean; channel: string; participants: { user_id: string; full_name: string }[]; inspector?: { full_name: string }; resolution_type?: string; resolution_note?: string; order_return_id?: string; voucher?: { code: string; amount: number; status: string; expires_at: string } };
+export const disputeStatuses: Record<string, string> = { OPEN: "Mới tiếp nhận", IN_REVIEW: "Đang xử lý", RESOLVED: "Đã giải quyết", REJECTED: "Đã bác bỏ" };
+export const disputeReasons: Record<string, string> = { NOT_AS_DESCRIBED: "Thiết bị không đúng mô tả", TRANSPORT_DAMAGE: "Hư hỏng khi vận chuyển", PART_SWAP: "Nghi vấn thay đổi linh kiện", PAYOUT_DELAY: "Chậm chi trả thu mua", OTHER: "Vấn đề khác" };
+export const priorities: Record<string, string> = { HIGH: "Cao", MEDIUM: "Trung bình", LOW: "Thấp" };
+export const resolutions: Record<string, string> = { RETURN_REFUND: "Nhận trả hàng & hoàn toàn bộ giá thiết bị", REFUND_ONLY: "Hoàn tiền, không yêu cầu gửi trả", WALLET_CREDIT: "Bồi thường vào số dư ReLoop", VOUCHER: "Cấp voucher bồi thường", EXPLANATION: "Giải thích & hoàn tất hỗ trợ", REJECT: "Bác bỏ khiếu nại kèm bằng chứng" };
+export const reviewStatuses: Record<string, string> = { PENDING: "Chờ duyệt", APPROVED: "Đã công khai", HIDDEN: "Đã ẩn", BLOCKED: "Đã chặn", DELETED: "Đã gỡ" };
+export const senderRoles: Record<string, string> = { BUYER: "Khách hàng", INSPECTOR: "Kỹ thuật viên", ADMIN: "ReLoop / CSKH" };
+export const mergeMessages = (old: ThreadMessage[], next: ThreadMessage[]) => [...new Map([...old, ...next].map(message => [message.id, message])).values()].sort((a, b) => a.id - b.id);
